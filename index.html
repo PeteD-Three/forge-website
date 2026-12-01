@@ -5,12 +5,12 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Forge | Trusted friendship. Wise counsel. Faithful leaders.</title>
-<meta name="description" content="The Forge strengthens men through biblical counseling, trusted friendships, and faithful leaders in Kansas City, Tulsa, and online.">
+<meta name="description" content="The Forge strengthens men through biblical counseling, trusted friendships, and training in faithful leadership in Kansas City, Tulsa, and online.">
 <link rel="icon" type="image/png" href="img/logo/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=15">
+<link rel="stylesheet" href="css/styles.css?v=35">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,15 +25,20 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html">Leader Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li class="more">
+          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More</button>
+          <ul class="more-menu" id="more-menu">
+            <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+          </ul>
+        </li>
       </ul>
       <div class="nav-actions">
-        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving">Give</a>
-        <a class="btn" href="talk.html#request">Set Up a Session</a>
+        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
+        <a class="btn" href="talk.html#help">How Can We Help You?</a>
       </div>
     </nav>
   </div>
@@ -46,116 +51,37 @@
     <p class="eyebrow">Trusted friendship. Wise counsel. Faithful leaders.</p>
     <h1>The world tells men, asking for help is weakness… <em>we&nbsp;disagree.</em></h1>
     <p class="lead">The Forge is a Christian nonprofit that strengthens men through biblical counseling, trusted friendships, and training in faithful leadership in Kansas City, Tulsa, and online.</p>
-    <div class="btn-row"><a class="btn" href="talk.html#request">Set Up a Session</a><a class="btn" href="leaders.html">Leader Equipping</a><a class="btn" href="groups.html">Find a group</a></div>
+    
   </div>
 </section>
 
-<section class="band-light">
-  <div class="container split top">
-    <div>
-      <span class="eyebrow">Our mission</span>
-      <p class="lead"><strong>To strengthen a man’s commitment to Christ by helping develop trusted friendships and offering sound biblical counsel.</strong></p>
-    </div>
-    <div>
-      <p>Encouragement, direction, and wise counsel from trusted friends and mentors are sought after by all. Men today need trusted relationships to strengthen their faith and resolve to be servant leaders at home, at work, in the community, and in their local church.</p>
-      <p><em>“As iron sharpens iron, so one man sharpens another.”</em> <strong>Proverbs 27:17</strong></p>
-    </div>
-  </div>
-</section>
-
-<section class="band-dark">
+<section class="band-light" id="start" aria-labelledby="paths-h">
   <div class="container">
     <div class="section-head center">
-      <h2>How we strengthen men</h2>
+      <h2 id="paths-h">What brings you here?</h2>
     </div>
-    <div class="grid-3">
-      <article class="card">
-        <figure class="photo "><img src="img/photos/trusted-friends.jpg" alt="A Forge biblical counselor praying with a man" loading="lazy" decoding="async"></figure>
-        <div class="card-body">
-          <h3>Biblical Counseling</h3>
-          <p>Drawing on scriptural wisdom, our biblical counselors help men through struggles, invite God’s healing, and regain hope amid life’s inevitable trials.</p>
-        </div>
-        <div class="card-foot"><a class="btn btn-block" href="talk.html#request">Set Up a Session</a></div>
-      </article>
-      <article class="card">
-        <figure class="photo "><img src="img/photos/tulsa-group.jpg" alt="A group of Forge leaders" loading="lazy" decoding="async"></figure>
-        <div class="card-body">
-          <h3>Leader Equipping</h3>
-          <p>Faithful leaders shepherd with wisdom and care. We combine group facilitation tools and biblical counseling principles so leaders feel ready to help the men around them.</p>
-        </div>
-        <div class="card-foot"><a class="btn btn-block" href="leaders.html#join">Join a course</a></div>
-      </article>
-      <article class="card">
-        <figure class="photo "><img src="img/photos/basketball.jpg" alt="Men playing basketball" loading="lazy" decoding="async"></figure>
-        <div class="card-body">
-          <h3>Groups</h3>
-          <p>Forge groups make time for honest conversation about life and faith, often shoulder to shoulder in an activity. Men process together and grow in trusted friendships.</p>
-        </div>
-        <div class="card-foot"><a class="btn btn-block" href="groups.html">Find a group</a></div>
-      </article>
+    <div class="paths">
+      <a class="path" href="counseling.html">
+        <img src="img/photos/trusted-friends.jpg" alt="A Forge biblical counselor praying with a man" loading="lazy" decoding="async" style="object-position:center 30%">
+        <span class="path-text"><span class="path-kicker">I’m here for</span><strong>Biblical Counseling</strong><span class="path-sub">Talk with a biblical counselor. Your first session is free.</span></span>
+        <span class="btn path-btn">Learn more</span>
+      </a>
+      <a class="path" href="leaders.html">
+        <img src="img/photos/tulsa-group.jpg" alt="A group of Forge leaders" loading="lazy" decoding="async" style="object-position:center 40%">
+        <span class="path-text"><span class="path-kicker">I’m here for</span><strong>Leader Equipping</strong><span class="path-sub">Training to lead groups and care well for the men around you.</span></span>
+        <span class="btn path-btn">Learn more</span>
+      </a>
+      <a class="path" href="groups.html">
+        <img src="img/photos/basketball.jpg" alt="Men playing basketball" loading="lazy" decoding="async" style="object-position:center 40%">
+        <span class="path-text"><span class="path-kicker">I’m here for</span><strong>Groups</strong><span class="path-sub">Honest conversation and trusted friendship, shoulder to shoulder.</span></span>
+        <span class="btn path-btn">Learn more</span>
+      </a>
+      <a class="path" href="veterans.html">
+        <img src="img/photos/veterans-march.jpg" alt="Veterans marching together" loading="lazy" decoding="async" style="object-position:center 40%">
+        <span class="path-text"><span class="path-kicker">Rally Point</span><strong>I’m a Veteran</strong><span class="path-sub">Veteran-led, Christ-centered, and built for brotherhood.</span></span>
+        <span class="btn path-btn">Learn more</span>
+      </a>
     </div>
-  </div>
-</section>
-
-<section class="band-sage">
-  <div class="container split wide-right">
-    <div class="video" role="img" aria-label="Video: Why men don’t ask for help"><span>Video: Why men don’t ask for help</span></div>
-    <div>
-      <span class="eyebrow">The truth is different</span>
-      <h2>Asking for help isn’t weakness.</h2>
-      <p class="lead">At The Forge, we believe it’s often the first step toward healing, freedom, and becoming the man God has called you to be.</p>
-      <p>Hear Clay Rojas, Tulsa Regional Director, share why so many men struggle in silence and how trusted friendships can change the direction of a man’s life.</p>
-      <div class="btn-row"><a class="btn" href="talk.html#request">Begin your biblical counseling journey</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="band-dark">
-  <div class="container split">
-    <div style="max-width:340px;width:100%;margin-inline:auto"><figure class="photo contain" style="--ar:3 / 4"><img src="img/rally-cover.png" alt="Rally Point by Clay Rojas book cover" loading="lazy" decoding="async"></figure></div>
-    <div>
-      <span class="eyebrow">Veterans</span>
-      <h2>Rally Point</h2>
-      <p class="lead accent">Veteran-led. Christ-centered. Built for brotherhood.</p>
-      <p>Rally Point is a veteran-led, faith-based initiative that guides men from isolation into authentic brotherhood, from trauma into renewed purpose, and toward lasting hope through Jesus.</p>
-      <div class="btn-row"><a class="btn" href="veterans.html">Explore veterans support</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="band-sage events-band" id="events">
-  <div class="container split">
-    <div>
-      <span class="eyebrow">Upcoming events</span>
-      <h2>Come to the next one.</h2>
-      <p class="lead">Meetups, outings, and gatherings where men connect shoulder to shoulder. No invitation needed.</p>
-    </div>
-    <div class="btn-row"><a class="btn" href="https://theforgeinitiative.churchcenter.com/calendar">See upcoming events</a></div>
-  </div>
-</section>
-
-<section class="band-light">
-  <div class="container">
-    <div class="section-head center">
-      <h2>Life change happens in relationship.</h2>
-      <p>Every photo tells the story of men finding trusted friendships, wise counsel, and opportunities to grow into faithful leaders.</p>
-    </div>
-  </div>
-  <div class="carousel">
-    <button class="arrow prev" type="button" aria-label="Previous photos">&#8249;</button>
-    <div class="track">
-      <div class="slide" style="width:420px"><figure class="photo "><img src="img/photos/proven-men.jpg" alt="Men meeting around a table" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:250px"><figure class="photo "><img src="img/photos/shop-talk.jpg" alt="Men talking at an event" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:520px"><figure class="photo "><img src="img/photos/golf-cart.jpg" alt="Men at the Forge golf tournament" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:360px"><figure class="photo "><img src="img/photos/brotherhood.jpg" alt="Men smiling together" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:420px"><figure class="photo "><img src="img/photos/fire-pit.jpg" alt="Men around a fire pit" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:300px"><figure class="photo "><img src="img/photos/large-group.jpg" alt="A large group gathered" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:420px"><figure class="photo "><img src="img/photos/retreat.jpg" alt="Forge retreat group photo" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:360px"><figure class="photo "><img src="img/photos/pickleball.jpg" alt="Playing pickleball" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:420px"><figure class="photo "><img src="img/photos/leader-lunch.jpg" alt="Leader lunch" loading="lazy" decoding="async"></figure></div>
-      <div class="slide" style="width:300px"><figure class="photo "><img src="img/photos/mentoring.jpg" alt="Mentoring" loading="lazy" decoding="async"></figure></div>
-    </div>
-    <button class="arrow next" type="button" aria-label="Next photos">&#8250;</button>
   </div>
 </section>
 
@@ -167,10 +93,10 @@
     <div class="container">
       <div>
         <h2>Not sure where to start?</h2>
-        <p>Answer a few questions and we’ll follow up to arrange your first session. Everything you share is confidential.</p>
+        <p>Call us, send a message, or answer a few questions and we’ll follow up to arrange your first session. Everything you share is confidential.</p>
       </div>
       <div class="btn-row">
-        <a class="btn" href="talk.html#request">Set Up a Session</a>
+        <a class="btn" href="talk.html#help">How Can We Help You?</a>
         <a class="btn btn-outline" href="tel:+19132146914">Call (913) 214-6914</a>
       </div>
     </div>
@@ -204,7 +130,7 @@
   <div class="container footer-main">
     <div class="footer-brand">
       <img src="img/logo/footer-wordmark.png" alt="The Forge" width="210" height="48">
-      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and faithful leaders.</p>
+      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
       
 <ul class="social" aria-label="Follow The Forge">
   <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
@@ -217,11 +143,11 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html">Leader Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
+        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
         <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
     </nav>
@@ -240,7 +166,7 @@
   </div>
 </footer>
 <script src="js/forms-config.js"></script>
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=6"></script>
 <script src="js/forms.js?v=5"></script>
 </body>
 </html>

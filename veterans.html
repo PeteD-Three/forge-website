@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=15">
+<link rel="stylesheet" href="css/styles.css?v=35">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,15 +25,20 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html">Leader Equipping</a></li>
         <li><a href="veterans.html" aria-current="page">Veterans</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li class="more">
+          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More</button>
+          <ul class="more-menu" id="more-menu">
+            <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+          </ul>
+        </li>
       </ul>
       <div class="nav-actions">
-        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving">Give</a>
-        <a class="btn" href="talk.html#request">Set Up a Session</a>
+        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
+        <a class="btn" href="talk.html#help">How Can We Help You?</a>
       </div>
     </nav>
   </div>
@@ -46,7 +51,7 @@
     <p class="eyebrow">Veterans</p>
     <h1>The <em>new mission</em> is peace.</h1>
     <p class="lead">And that requires a different type of warrior. Rally Point is veteran-led, Christ-centered, and built for brotherhood.</p>
-    <div class="btn-row"><a class="btn" href="groups.html#contact">Join a Rally Point group</a><a class="btn btn-outline" href="talk.html#request">Set Up a Session</a></div>
+    <div class="btn-row"><a class="btn" href="groups.html#group-finder">Join a Rally Point group</a><a class="btn btn-outline" href="talk.html#help">Speak with a biblical counselor</a></div>
   </div>
 </section>
 
@@ -87,6 +92,7 @@
           <p><em>A Veteran’s Field Guide to Mental Health and Soul Restoration</em> helps veterans navigate life after service through personal stories, mental health assessments, and biblical truth.</p>
           <p>The 8-week, peer-to-peer curriculum was developed by a veteran, trained biblical counselor, and pastor at heart. Each veteran-led cohort becomes a brotherhood.</p>
         </div>
+        <div class="card-foot"><a class="btn btn-block" href="groups.html#group-finder">Join a Rally Point group</a></div>
       </article>
       <article class="card dark">
         <figure class="photo "><img src="img/photos/survival-kru.jpg" alt="Veterans hiking with packs" loading="lazy" decoding="async"></figure>
@@ -95,6 +101,7 @@
           <p>Brotherhood isn’t defined by branch of service, war era, rank, or age. Veterans come together around a shared mission: to pursue peace through faith.</p>
           <p>Expect to be challenged, encouraged, and known, through study, conversation, prayer, and shared experience.</p>
         </div>
+        <div class="card-foot"><a class="btn btn-block" href="groups.html#events">See upcoming events</a></div>
       </article>
       <article class="card dark">
         <figure class="photo " style="--pos:center 40%"><img src="img/photos/veterans-beach.jpg" alt="A veteran standing by the ocean" loading="lazy" decoding="async"></figure>
@@ -103,6 +110,7 @@
           <p>Biblical counseling gives veterans space to work through the challenges of military service and life beyond it.</p>
           <p>Rooted in Scripture and compassionate care, it helps veterans find renewed purpose and move toward lasting healing.</p>
         </div>
+        <div class="card-foot"><a class="btn btn-block" href="talk.html#help">Speak with a biblical counselor</a></div>
       </article>
     </div>
   </div>
@@ -121,6 +129,11 @@
       <div><span class="n">03</span>Renewed purpose</div>
       <div><span class="n">04</span>Soul restoration</div>
     </div>
+    <div class="btn-row center" style="margin-top:40px">
+      <a class="btn" href="groups.html#group-finder">Join a Rally Point group</a>
+      <a class="btn btn-outline" href="talk.html#help">Speak with a biblical counselor</a>
+      <a class="btn btn-outline" href="tel:+19132146914">Call (913) 214-6914</a>
+    </div>
   </div>
 </section>
 
@@ -137,17 +150,20 @@
 </section>
 
 <section class="band-dark">
-  <div class="container split wide-right top">
-    <div>
-      <div style="max-width:240px"><div class="avatar" role="img" aria-label="Clay Rojas">CR</div></div>
-      <h3 style="margin-top:16px">Clay Rojas</h3>
-      <p>Regional Director in Tulsa and USMC veteran<br><a href="mailto:clayr@theforge.org">clayr@theforge.org</a></p>
-    </div>
+  <div class="container split wide-right">
+    <div style="max-width:360px;width:100%;margin-inline:auto"><figure class="photo contain" style="--ar:3 / 4"><img src="img/rally-cover.png" alt="Rally Point by Clay Rojas book cover" loading="lazy" decoding="async"></figure></div>
     <div>
       <span class="eyebrow">The heart behind Rally Point</span>
       <h2>A mission that’s personal.</h2>
       <p>Clay Rojas, a USMC veteran with three combat deployments, biblical counselor, and author of <strong>Rally Point: A Veteran’s Field Guide to Mental Health and Soul Restoration</strong>, brings together firsthand military experience, years of working with veterans and first responders, and a passion for helping men find restoration in Jesus Christ.</p>
       <p>Clay’s heart is to help veterans find trusted brotherhood, wise biblical counsel, and a path toward hope and healing—reminding them that while one mission may have ended, God is not finished writing their story.</p>
+      <div class="author">
+        <div class="author-pic"><div class="avatar" role="img" aria-label="Clay Rojas">CR</div></div>
+        <div>
+          <h3>Clay Rojas</h3>
+          <p>Regional Director in Tulsa and USMC veteran<br><a href="mailto:clayr@theforge.org">clayr@theforge.org</a></p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -165,7 +181,7 @@
       <h2>Help every veteran find hope.</h2>
       <p>Whether you’re a veteran seeking hope, a church looking to partner, or someone who believes every veteran deserves brotherhood and biblical hope, you can make a lasting impact. Ask us for the Veterans Initiative case for support.</p>
       <div class="btn-row">
-        <a class="btn" href="impact.html">Support the Veterans Initiative</a>
+        <a class="btn" href="get-involved.html">Support the Veterans Initiative</a>
         <a class="btn btn-outline" href="mailto:info@theforge.org?subject=Veterans%20Initiative%20case%20for%20support">Request the case for support</a>
       </div>
     </div>
@@ -181,7 +197,7 @@
   <div class="container footer-main">
     <div class="footer-brand">
       <img src="img/logo/footer-wordmark.png" alt="The Forge" width="210" height="48">
-      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and faithful leaders.</p>
+      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
       
 <ul class="social" aria-label="Follow The Forge">
   <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
@@ -194,11 +210,11 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html">Leader Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
+        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
         <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
     </nav>
@@ -217,7 +233,7 @@
   </div>
 </footer>
 <script src="js/forms-config.js"></script>
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=6"></script>
 <script src="js/forms.js?v=5"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=15">
+<link rel="stylesheet" href="css/styles.css?v=35">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,15 +25,20 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html" aria-current="page">Leader Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li class="more">
+          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More</button>
+          <ul class="more-menu" id="more-menu">
+            <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+          </ul>
+        </li>
       </ul>
       <div class="nav-actions">
-        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving">Give</a>
-        <a class="btn" href="talk.html#request">Set Up a Session</a>
+        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
+        <a class="btn" href="talk.html#help">How Can We Help You?</a>
       </div>
     </nav>
   </div>
@@ -46,7 +51,7 @@
     <p class="eyebrow">Leader Equipping</p>
     <h1><em>Faithful</em> leaders are needed.</h1>
     <p class="lead">Equipping men to lead with Christlike character, shepherd others faithfully, and make disciples in every area of life.</p>
-    <div class="btn-row"><a class="btn" href="#join">Sign up for a course</a><a class="btn btn-outline" href="#approach">How we equip leaders</a></div>
+    <div class="btn-row"><a class="btn" href="#join">Get course details</a><a class="btn btn-outline" href="#approach">How we equip leaders</a></div>
   </div>
 </section>
 
@@ -87,35 +92,60 @@
       <p>The Forge strengthens faithful leaders in their ability to love and shepherd group members well. Classes are offered in Kansas City, in Tulsa, and online.</p>
     </div>
   </div>
+  <div class="container" id="outline">
+    <h3 class="outline-h">Course outline</h3>
+    <ol class="outline">
+        <li class="session c1 up">
+          <h4 class="bar">A Vision for Leadership</h4>
+          <div class="info"><span class="pin" aria-hidden="true"><span class="n">1</span></span><p>Call men to lead as trusted friends and mentors, defining faithfulness as the true mark of a leader.</p></div>
+        </li>
+        <li class="session c2 down">
+          <h4 class="bar">Biblical Qualities of Leaders</h4>
+          <div class="info"><span class="pin" aria-hidden="true"><span class="n">2</span></span><p>Discuss qualities leaders should strive to exhibit and model for the men they lead.</p></div>
+        </li>
+        <li class="session c3 up">
+          <h4 class="bar">Facilitating Group Discussion</h4>
+          <div class="info"><span class="pin" aria-hidden="true"><span class="n">3</span></span><p>Offer practical tips on how to facilitate discussion: how to draw out, redirect, or lovingly confront group members.</p></div>
+        </li>
+        <li class="session c4 down">
+          <h4 class="bar">Roles &amp; Strategies of Group Leaders</h4>
+          <div class="info"><span class="pin" aria-hidden="true"><span class="n">4</span></span><p>Detail the God-given roles of leaders and provide strategies for leading a small group.</p></div>
+        </li>
+        <li class="session c5 up">
+          <h4 class="bar">Basics of Biblical Counseling I</h4>
+          <div class="info"><span class="pin" aria-hidden="true"><span class="n">5</span></span><p>Define biblical counseling and the principles it shares with discipleship.</p></div>
+        </li>
+        <li class="session c6 down">
+          <h4 class="bar">Basics of Biblical Counseling II</h4>
+          <div class="info"><span class="pin" aria-hidden="true"><span class="n">6</span></span><p>Equip men with basic biblical counseling skills to evaluate and address unhealthy beliefs, desires, and behaviors.</p></div>
+        </li>
+        <li class="session c7 last">
+          <h4 class="bar">Biblical Wisdom for Trials &amp; Temptation</h4>
+          <div class="info"><span class="pin" aria-hidden="true"><span class="n">7</span></span><p>Provide practical ways to offer wise counsel for issues such as addiction, anger, depression, and anxiety. Demonstrate how to apply key passages of Scripture to address the trials and temptations all men face.</p></div>
+        </li>
+    </ol>
+  </div>
 </section>
 
 <section class="band-sage" id="join">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Join a course</span>
-      <h2>Sign up for the next training.</h2>
-      <p>The Leader Equipping Sessions further one of the critical points of our mission: for men to sharpen one another as they grow in trusted friendships (Proverbs 27:17).</p>
+      <h2>Tell us where and when.</h2>
+      <p>Courses run in 8-week seasons in Kansas City, in Tulsa, and online. Tell us where you are and when you’re interested, and we’ll send you the details for the next one. The Leader Equipping Sessions further one of the critical points of our mission: for men to sharpen one another as they grow in trusted friendships (Proverbs 27:17).</p>
     </div>
     
-    <div class="courses" aria-label="Upcoming courses">
-      <h3>Upcoming courses</h3>
-      <ul>
-        <li><strong>Kansas City</strong><span>Tuesdays, Jan 12 – Mar 2, 2027 · 6:30 pm</span><span>Overland Park, KS (location to be confirmed)</span><em class="tag">Sample</em></li>
-        <li><strong>Tulsa</strong><span>Thursdays, Jan 14 – Mar 4, 2027 · 6:30 pm</span><span>Tulsa, OK (location to be confirmed)</span><em class="tag">Sample</em></li>
-        <li><strong>Online</strong><span>Mondays, Feb 1 – Mar 22, 2027 · 7:00 pm CT</span><span>Live on video</span><em class="tag">Sample</em></li>
-      </ul>
-    </div>
-    
-<form class="wizard" data-form="leader" data-wizard data-success="Thank you! We received your sign-up for the Leader Equipping Course and will be in touch about the next training." action="#" method="post" novalidate>
+<form class="wizard" data-form="leader" data-wizard data-success="Thank you! We received your interest in the Leader Equipping Course and will send you details about the next one." action="#" method="post" novalidate>
   <ol class="wizard-rail" aria-hidden="true">
     <li class="is-current"><span class="n">1</span><span class="t">Location</span></li>
     <li><span class="n">2</span><span class="t">Veteran</span></li>
-    <li><span class="n">3</span><span class="t">Contact</span></li>
+    <li><span class="n">3</span><span class="t">When</span></li>
+    <li><span class="n">4</span><span class="t">Contact</span></li>
   </ol>
   <div class="wizard-main">
     
-    <div class="wbar" aria-hidden="true"><span style="width:33%"></span></div>
-    <p class="wnow" aria-live="polite">Step <b data-now>1</b> of 3</p>
+    <div class="wbar" aria-hidden="true"><span style="width:25%"></span></div>
+    <p class="wnow" aria-live="polite">Step <b data-now>1</b> of 4</p>
     
     <div class="wstep" role="group" aria-labelledby="leader-h1" data-step="1" data-title="Location" data-auto>
       <h2 id="leader-h1" tabindex="-1">Where would you like to take the course?</h2>
@@ -153,8 +183,29 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="leader-h3" data-step="3" data-title="Contact" hidden>
-      <h2 id="leader-h3" tabindex="-1">Where can we send details?</h2>
+    <div class="wstep" role="group" aria-labelledby="leader-h3" data-step="3" data-title="When" data-auto hidden>
+      <h2 id="leader-h3" tabindex="-1">When are you interested?</h2>
+      <p class="help">Courses run in 8-week seasons. Pick the one that suits you best and we’ll send details.</p>
+      
+<div class="tiles" role="radiogroup" aria-label="When you are interested">
+  
+<label class="tile"><input type="radio" name="season" value="January"><span>January</span></label>
+  
+<label class="tile"><input type="radio" name="season" value="March"><span>March</span></label>
+  
+<label class="tile"><input type="radio" name="season" value="Summer"><span>Summer</span></label>
+  
+<label class="tile"><input type="radio" name="season" value="Not sure yet"><span>Not sure yet</span></label>
+</div>
+      <p class="err step-err" hidden></p>
+      <div class="wactions">
+        <button class="btn btn-outline" type="button" data-back>Back</button>
+        <button class="btn" type="button" data-next>Next</button>
+      </div>
+    </div>
+
+    <div class="wstep" role="group" aria-labelledby="leader-h4" data-step="4" data-title="Contact" hidden>
+      <h2 id="leader-h4" tabindex="-1">Where can we send details?</h2>
       
       <div class="row2">
       
@@ -217,7 +268,7 @@
   <div class="container footer-main">
     <div class="footer-brand">
       <img src="img/logo/footer-wordmark.png" alt="The Forge" width="210" height="48">
-      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and faithful leaders.</p>
+      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
       
 <ul class="social" aria-label="Follow The Forge">
   <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
@@ -230,11 +281,11 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html">Leader Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
+        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
         <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
     </nav>
@@ -253,7 +304,7 @@
   </div>
 </footer>
 <script src="js/forms-config.js"></script>
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=6"></script>
 <script src="js/forms.js?v=5"></script>
 </body>
 </html>

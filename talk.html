@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Set Up a Session | The Forge</title>
-<meta name="description" content="Set up a first session with a Forge biblical counselor. Answer a few questions and we will follow up to arrange it.">
+<title>How Can We Help You? | The Forge</title>
+<meta name="description" content="Call The Forge, send a message, or start a short form, and we will follow up to arrange a first session with a biblical counselor.">
 <link rel="icon" type="image/png" href="img/logo/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=15">
+<link rel="stylesheet" href="css/styles.css?v=35">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,15 +25,20 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html">Leader Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li class="more">
+          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More</button>
+          <ul class="more-menu" id="more-menu">
+            <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="get-involved.html">Get Involved</a></li>
+          </ul>
+        </li>
       </ul>
       <div class="nav-actions">
-        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving">Give</a>
-        <a class="btn" href="talk.html#request">Set Up a Session</a>
+        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
+        <a class="btn" href="talk.html#help">How Can We Help You?</a>
       </div>
     </nav>
   </div>
@@ -43,10 +48,10 @@
 
 <section class="hero" style="--hero:url(../img/photos/trusted-friends.jpg);--hero-pos:center 35%">
   <div class="container">
-    <p class="eyebrow">Counseling</p>
-    <h1>Set up a session.</h1>
-    <p class="lead">Answer a few questions and we’ll match you with a biblical counselor. Everything you share is kept confidential.</p>
-    <div class="btn-row"><a class="btn btn-outline" href="tel:+19132146914">Prefer to call? (913) 214-6914</a></div>
+    <p class="eyebrow">Biblical Counseling</p>
+    <h1>How can we help you?</h1>
+    <p class="lead">Reach out the way that feels easiest. Everything you share is kept confidential.</p>
+    <div class="btn-row"><a class="btn" href="#help">Ways to reach us</a></div>
   </div>
 </section>
 
@@ -66,52 +71,121 @@
   </div>
 </section>
 
-<section class="band-light">
-  <div class="container split">
-    <div>
-      <h2>Take the first step.</h2>
-      <p>Biblical counseling at The Forge offers guidance and truth to help men resolve difficulties, ease pain, confront sin, and make wise decisions, and it points men toward genuine faith in Jesus Christ.</p>
-      <p>Answer a few questions so we can understand who you are and what you’re facing. Share only what you’re comfortable with. <strong>After you finish, we’ll follow up to arrange your session.</strong> Your biblical counselor will ask for anything else when you meet.</p>
-      <p>Want to know more first? <a href="counseling.html">See how biblical counseling works and meet our biblical counselors.</a></p>
+<section class="band-dark" id="help" aria-labelledby="help-h">
+  <div class="container">
+    <div class="section-head center">
+      <h2 id="help-h">Three ways to reach us</h2>
+      <p>Pick whichever feels right. We’ll follow up to arrange your first session with a biblical counselor.</p>
     </div>
-    <figure class="photo " style="--ar:4 / 3"><img src="img/photos/men-discussion.jpg" alt="Two men talking over coffee" loading="lazy" decoding="async"></figure>
+    <div class="grid-3">
+      <article class="card">
+        <div class="card-body">
+          <h3>Call us</h3>
+          <p>Talk to someone now. If we can’t pick up, leave a voicemail and we’ll call you back.</p>
+        </div>
+        <div class="card-foot"><a class="btn btn-block" href="tel:+19132146914">Call (913) 214-6914</a></div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>Send us a message</h3>
+          <p>Share your name and how to reach you. Good if you have a question first.</p>
+        </div>
+        <div class="card-foot"><a class="btn btn-block" href="#message" data-choice="message">Send a message</a></div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>Start now</h3>
+          <p>Answer a few questions about what you’re facing, one step at a time, and we’ll match you with a biblical counselor.</p>
+        </div>
+        <div class="card-foot"><a class="btn btn-block" href="#request" data-choice="request">Start the form</a></div>
+      </article>
+    </div>
   </div>
 </section>
 
-<section class="band-sage" id="request">
+<section class="band-sage" id="message" data-panel>
+  <div class="container narrow">
+    <p><a class="back-link" href="#help" data-choice="">&larr; Other ways to reach us</a></p>
+    
+<form class="wizard panel-form" data-form="message" data-success="Thank you. We received your message and will follow up soon." action="#" method="post" novalidate>
+  <p class="notice"><strong>The Forge is not a licensed counseling agency.</strong> We offer biblical counseling grounded in Scripture.</p>
+  <div class="row2">
+    
+<div class="field">
+  <label for="ms-name">Name<span class="req" aria-hidden="true"> *</span></label>
+  <input id="ms-name" name="name" type="text" required autocomplete="name" >
+  <p class="err" id="ms-name-err" hidden></p>
+</div>
+    
+<div class="field">
+  <label for="ms-email">Email<span class="req" aria-hidden="true"> *</span></label>
+  <input id="ms-email" name="email" type="email" required autocomplete="email" >
+  <p class="err" id="ms-email-err" hidden></p>
+</div>
+  </div>
+  <div class="row2">
+    
+<div class="field">
+  <label for="ms-phone">Phone (optional)</label>
+  <input id="ms-phone" name="phone" type="tel" autocomplete="tel" >
+  <p class="err" id="ms-phone-err" hidden></p>
+</div>
+  </div>
+  <h3 class="sub">Best way to reach you <span class="opt">(optional)</span></h3>
+  
+<div class="tiles" role="radiogroup" aria-label="Best way to reach you">
+  
+<label class="tile"><input type="radio" name="contact_pref" value="Phone call"><span>Phone call</span></label>
+  
+<label class="tile"><input type="radio" name="contact_pref" value="Text message"><span>Text message</span></label>
+  
+<label class="tile"><input type="radio" name="contact_pref" value="Email"><span>Email</span></label>
+</div>
+  <div style="margin-top:24px">
+  
+<div class="field">
+  <label for="ms-about">What would you like to talk about? (optional)</label>
+  <textarea id="ms-about" name="message" rows="5"></textarea>
+</div>
+  </div>
+  <div class="wactions"><span></span><button class="btn" type="submit">Send message</button></div>
+  <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <div class="form-status" role="status" aria-live="polite" hidden></div>
+</form>
+  </div>
+</section>
+
+<section class="band-sage" id="request" data-panel>
   <div class="container">
+    <p><a class="back-link" href="#help" data-choice="">&larr; Other ways to reach us</a></p>
     
 <form class="wizard" data-form="intake" data-wizard data-success="Thank you. We received your request. A Forge biblical counselor will follow up to arrange your first session." action="#" method="post" novalidate>
   <ol class="wizard-rail" aria-hidden="true">
     <li class="is-current"><span class="n">1</span><span class="t">Type</span></li>
     <li><span class="n">2</span><span class="t">Topics</span></li>
     <li><span class="n">3</span><span class="t">Location</span></li>
-    <li><span class="n">4</span><span class="t">Counselor</span></li>
-    <li><span class="n">5</span><span class="t">Your story</span></li>
-    <li><span class="n">6</span><span class="t">Tried so far</span></li>
-    <li><span class="n">7</span><span class="t">Your hopes</span></li>
-    <li><span class="n">8</span><span class="t">Health</span></li>
-    <li><span class="n">9</span><span class="t">Family</span></li>
-    <li><span class="n">10</span><span class="t">Faith</span></li>
-    <li><span class="n">11</span><span class="t">Timing</span></li>
-    <li><span class="n">12</span><span class="t">About you</span></li>
-    <li><span class="n">13</span><span class="t">Contact</span></li>
-    <li><span class="n">14</span><span class="t">Review</span></li>
+    <li><span class="n">4</span><span class="t">Biblical counselor</span></li>
+    <li><span class="n">5</span><span class="t">About you</span></li>
+    <li><span class="n">6</span><span class="t">Home and family</span></li>
+    <li><span class="n">7</span><span class="t">Health and history</span></li>
+    <li><span class="n">8</span><span class="t">Faith</span></li>
+    <li><span class="n">9</span><span class="t">In your own words</span></li>
+    <li><span class="n">10</span><span class="t">Review</span></li>
   </ol>
   <div class="wizard-main">
     <p class="notice"><strong>The Forge is not a licensed counseling agency.</strong> We offer biblical counseling grounded in Scripture. After you finish, we’ll follow up to arrange your session.</p>
-    <div class="wbar" aria-hidden="true"><span style="width:7%"></span></div>
-    <p class="wnow" aria-live="polite">Step <b data-now>1</b> of 14</p>
+    <div class="wbar" aria-hidden="true"><span style="width:10%"></span></div>
+    <p class="wnow" aria-live="polite">Step <b data-now>1</b> of 10</p>
     
     <div class="wstep" role="group" aria-labelledby="intake-h1" data-step="1" data-title="Type" data-auto>
       <h2 id="intake-h1" tabindex="-1">What kind of biblical counseling are you looking for?</h2>
       
       
-<div class="tiles" role="radiogroup" aria-label="Counseling type">
+<div class="tiles" role="radiogroup" aria-label="Biblical counseling type">
   
-<label class="tile"><input type="radio" name="counseling_type" value="Individual counseling"><span>Individual counseling</span></label>
+<label class="tile"><input type="radio" name="counseling_type" value="Individual biblical counseling"><span>Individual biblical counseling</span></label>
   
-<label class="tile"><input type="radio" name="counseling_type" value="Marriage or couples counseling"><span>Marriage or couples counseling</span></label>
+<label class="tile"><input type="radio" name="counseling_type" value="Marriage or couples biblical counseling"><span>Marriage or couples biblical counseling</span></label>
 </div>
       <p class="err step-err" hidden></p>
       <div class="wactions">
@@ -222,7 +296,7 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h4" data-step="4" data-title="Counselor" data-optional data-filter hidden>
+    <div class="wstep" role="group" aria-labelledby="intake-h4" data-step="4" data-title="Biblical counselor" data-optional data-filter hidden>
       <h2 id="intake-h4" tabindex="-1">Which biblical counselor would you like to meet with?</h2>
       <p class="help">Optional. If you have no preference, we will match you with someone. Assignments depend on availability.</p>
       <div class="tiles" role="radiogroup" aria-label="Biblical counselor">
@@ -253,460 +327,9 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h5" data-step="5" data-title="Your story" data-optional hidden>
-      <h2 id="intake-h5" tabindex="-1">What brought you in?</h2>
-      <p class="help">In your own words, describe what you are facing. A few sentences is plenty. Share only what you are comfortable with.</p>
-      
-<div class="field">
-  <label for="in-story">What brought you in? (optional)</label>
-  <textarea id="in-story" name="what_brought_you" rows="6"></textarea>
-</div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h6" data-step="6" data-title="Tried so far" data-optional hidden>
-      <h2 id="intake-h6" tabindex="-1">What have you already tried?</h2>
-      <p class="help">Choose all that apply.</p>
-      
-<div class="tiles" role="group" aria-label="What you have tried">
-  
-<label class="tile"><input type="checkbox" name="tried" value="Prayer and Scripture"><span>Prayer and Scripture</span></label>
-  
-<label class="tile"><input type="checkbox" name="tried" value="Talking with a pastor or mentor"><span>Talking with a pastor or mentor</span></label>
-  
-<label class="tile"><input type="checkbox" name="tried" value="Talking with family or friends"><span>Talking with family or friends</span></label>
-  
-<label class="tile"><input type="checkbox" name="tried" value="Counseling before"><span>Counseling before</span></label>
-  
-<label class="tile"><input type="checkbox" name="tried" value="Books, podcasts, or classes"><span>Books, podcasts, or classes</span></label>
-  
-<label class="tile"><input type="checkbox" name="tried" value="Medical or clinical care"><span>Medical or clinical care</span></label>
-  
-<label class="tile"><input type="checkbox" name="tried" value="Nothing yet"><span>Nothing yet</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-tried">What have you done on your own to work through this? (optional)</label>
-  <textarea id="in-tried" name="tried_other" rows="3"></textarea>
-</div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h7" data-step="7" data-title="Your hopes" data-optional hidden>
-      <h2 id="intake-h7" tabindex="-1">What do you hope to gain?</h2>
-      <p class="help">Choose all that apply.</p>
-      
-<div class="tiles" role="group" aria-label="What you hope to gain">
-  
-<label class="tile"><input type="checkbox" name="hopes" value="Peace and rest"><span>Peace and rest</span></label>
-  
-<label class="tile"><input type="checkbox" name="hopes" value="Freedom from a habit or sin"><span>Freedom from a habit or sin</span></label>
-  
-<label class="tile"><input type="checkbox" name="hopes" value="A stronger marriage"><span>A stronger marriage</span></label>
-  
-<label class="tile"><input type="checkbox" name="hopes" value="Healthier family relationships"><span>Healthier family relationships</span></label>
-  
-<label class="tile"><input type="checkbox" name="hopes" value="Healing from the past"><span>Healing from the past</span></label>
-  
-<label class="tile"><input type="checkbox" name="hopes" value="Clarity for a decision"><span>Clarity for a decision</span></label>
-  
-<label class="tile"><input type="checkbox" name="hopes" value="A deeper walk with Christ"><span>A deeper walk with Christ</span></label>
-  
-<label class="tile"><input type="checkbox" name="hopes" value="Someone to talk to"><span>Someone to talk to</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-hopes">What are you hoping we can do for you? (optional)</label>
-  <textarea id="in-hopes" name="hopes_other" rows="3"></textarea>
-</div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h8" data-step="8" data-title="Health" data-optional hidden>
-      <h2 id="intake-h8" tabindex="-1">How are you doing physically and emotionally?</h2>
-      <p class="help">All optional.</p>
-      <h3 class="sub">Your physical condition right now</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Your physical condition right now">
-  
-<label class="tile"><input type="radio" name="physical" value="Poor"><span>Poor</span></label>
-  
-<label class="tile"><input type="radio" name="physical" value="Fair"><span>Fair</span></label>
-  
-<label class="tile"><input type="radio" name="physical" value="Average"><span>Average</span></label>
-  
-<label class="tile"><input type="radio" name="physical" value="Good"><span>Good</span></label>
-  
-<label class="tile"><input type="radio" name="physical" value="Great"><span>Great</span></label>
-</div>
-      <h3 class="sub">Your emotional condition right now</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Your emotional condition right now">
-  
-<label class="tile"><input type="radio" name="emotional" value="Poor"><span>Poor</span></label>
-  
-<label class="tile"><input type="radio" name="emotional" value="Fair"><span>Fair</span></label>
-  
-<label class="tile"><input type="radio" name="emotional" value="Average"><span>Average</span></label>
-  
-<label class="tile"><input type="radio" name="emotional" value="Good"><span>Good</span></label>
-  
-<label class="tile"><input type="radio" name="emotional" value="Great"><span>Great</span></label>
-</div>
-      <h3 class="sub">Have you seen a psychologist, psychiatrist, or counselor before?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Have you seen a psychologist, psychiatrist, or counselor before?">
-  
-<label class="tile"><input type="radio" name="seen_before" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="seen_before" value="No"><span>No</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-seen">If yes, when, why, and how did it go? (optional)</label>
-  <input id="in-seen" name="seen_before_details" type="text" >
-  <p class="err" id="in-seen-err" hidden></p>
-</div>
-      <h3 class="sub">Do you now, or did you ever, struggle with alcohol or drugs?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Do you now, or did you ever, struggle with alcohol or drugs?">
-  
-<label class="tile"><input type="radio" name="substances" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="substances" value="No"><span>No</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-subs">If yes, please explain (optional)</label>
-  <input id="in-subs" name="substances_details" type="text" >
-  <p class="err" id="in-subs-err" hidden></p>
-</div>
-      
-<div class="field">
-  <label for="in-events">Any recent significant events? For example a job loss, birth, death, or success (optional)</label>
-  <textarea id="in-events" name="recent_events" rows="3"></textarea>
-</div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h9" data-step="9" data-title="Family" data-optional hidden>
-      <h2 id="intake-h9" tabindex="-1">Tell us about your family.</h2>
-      <p class="help">All optional. Skip anything that does not apply.</p>
-      <h3 class="sub">Marital status</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Marital status">
-  
-<label class="tile"><input type="radio" name="marital" value="Single"><span>Single</span></label>
-  
-<label class="tile"><input type="radio" name="marital" value="Engaged"><span>Engaged</span></label>
-  
-<label class="tile"><input type="radio" name="marital" value="Married"><span>Married</span></label>
-  
-<label class="tile"><input type="radio" name="marital" value="Remarried"><span>Remarried</span></label>
-  
-<label class="tile"><input type="radio" name="marital" value="Separated"><span>Separated</span></label>
-  
-<label class="tile"><input type="radio" name="marital" value="Divorced"><span>Divorced</span></label>
-  
-<label class="tile"><input type="radio" name="marital" value="Widowed"><span>Widowed</span></label>
-</div>
-      <div class="row2" style="margin-top:20px">
-        
-<div class="field">
-  <label for="in-spouse">If married, your spouse’s full name</label>
-  <input id="in-spouse" name="spouse_name" type="text" >
-  <p class="err" id="in-spouse-err" hidden></p>
-</div>
-        
-<div class="field">
-  <label for="in-years">If married, how long?</label>
-  <input id="in-years" name="years_married" type="text" >
-  <p class="err" id="in-years-err" hidden></p>
-</div>
-      </div>
-      
-<div class="field">
-  <label for="in-when">If divorced or widowed, when?</label>
-  <input id="in-when" name="divorced_widowed_when" type="text" >
-  <p class="err" id="in-when-err" hidden></p>
-</div>
-      <h3 class="sub">Is your spouse in favor of you coming to counseling?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Is your spouse in favor of you coming to counseling?">
-  
-<label class="tile"><input type="radio" name="spouse_favor" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="spouse_favor" value="No"><span>No</span></label>
-</div>
-      <h3 class="sub">Is your spouse willing to come to counseling if needed?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Is your spouse willing to come to counseling if needed?">
-  
-<label class="tile"><input type="radio" name="spouse_willing" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="spouse_willing" value="No"><span>No</span></label>
-</div>
-      <div style="margin-top:20px">
-      
-<div class="field">
-  <label for="in-kids">Do you have children? If so, what are their ages?</label>
-  <textarea id="in-kids" name="children" rows="2"></textarea>
-</div>
-      
-<div class="field">
-  <label for="in-kids2">If so, how would you describe your relationship with them?</label>
-  <textarea id="in-kids2" name="children_relationship" rows="3"></textarea>
-</div>
-      </div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h10" data-step="10" data-title="Faith" data-optional hidden>
-      <h2 id="intake-h10" tabindex="-1">Tell us about your faith.</h2>
-      <p class="help">Faith is part of biblical counseling. Some people have questions, doubts, or painful experiences with it, and for others it is not an issue. Answer what you are comfortable with.</p>
-      
-<div class="field">
-  <label for="in-aff">Religious or spiritual affiliation, if any</label>
-  <input id="in-aff" name="affiliation" type="text" >
-  <p class="err" id="in-aff-err" hidden></p>
-</div>
-      
-<div class="field">
-  <label for="in-jesus">Do you believe in God? Who is Jesus Christ to you?</label>
-  <textarea id="in-jesus" name="who_is_jesus" rows="3"></textarea>
-</div>
-      <h3 class="sub">Do you know with certainty that you would enter heaven upon your death?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Do you know with certainty that you would enter heaven upon your death?">
-  
-<label class="tile"><input type="radio" name="heaven" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="heaven" value="No"><span>No</span></label>
-  
-<label class="tile"><input type="radio" name="heaven" value="Not sure"><span>Not sure</span></label>
-</div>
-      <h3 class="sub">Have you had any past or present involvement with the occult, such as Ouija boards, witchcraft, New Age practices, séances, or fortune telling?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Have you had any past or present involvement with the occult, such as Ouija boards, witchcraft, New Age practices, séances, or fortune telling?">
-  
-<label class="tile"><input type="radio" name="occult" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="occult" value="No"><span>No</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-occult">If yes, please explain (optional)</label>
-  <input id="in-occult" name="occult_details" type="text" >
-  <p class="err" id="in-occult-err" hidden></p>
-</div>
-      
-<div class="field">
-  <label for="in-faithchg">Any recent changes, good or bad, in your faith?</label>
-  <input id="in-faithchg" name="faith_changes" type="text" >
-  <p class="err" id="in-faithchg-err" hidden></p>
-</div>
-      <h3 class="sub">Do you pray or meditate?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Do you pray or meditate?">
-  
-<label class="tile"><input type="radio" name="prays" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="prays" value="No"><span>No</span></label>
-</div>
-      <h3 class="sub">Do you read the Bible?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Do you read the Bible?">
-  
-<label class="tile"><input type="radio" name="reads_bible" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="reads_bible" value="No"><span>No</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-habit">How often do you pray or read the Bible? What does that time look like?</label>
-  <input id="in-habit" name="prayer_habit" type="text" >
-  <p class="err" id="in-habit-err" hidden></p>
-</div>
-      <h3 class="sub">Do you attend church?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Do you attend church?">
-  
-<label class="tile"><input type="radio" name="church" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="church" value="No"><span>No</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-church">Church name</label>
-  <input id="in-church" name="church_name" type="text" >
-  <p class="err" id="in-church-err" hidden></p>
-</div>
-      <h3 class="sub">Have you talked with your pastor or a church leader about your concerns?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Have you talked with your pastor or a church leader about your concerns?">
-  
-<label class="tile"><input type="radio" name="spoke_pastor" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="spoke_pastor" value="No"><span>No</span></label>
-</div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h11" data-step="11" data-title="Timing" data-optional hidden>
-      <h2 id="intake-h11" tabindex="-1">What times work for you?</h2>
-      <p class="help">Choose all that apply. We’ll follow up to arrange a time.</p>
-      
-<div class="tiles" role="group" aria-label="Best times">
-  
-<label class="tile"><input type="checkbox" name="times" value="Weekday mornings"><span>Weekday mornings</span></label>
-  
-<label class="tile"><input type="checkbox" name="times" value="Weekday afternoons"><span>Weekday afternoons</span></label>
-  
-<label class="tile"><input type="checkbox" name="times" value="Weekday evenings"><span>Weekday evenings</span></label>
-  
-<label class="tile"><input type="checkbox" name="times" value="Saturdays"><span>Saturdays</span></label>
-  
-<label class="tile"><input type="checkbox" name="times" value="Flexible"><span>Flexible</span></label>
-</div>
-      
-<div class="field">
-  <label for="in-times">Your three best times during the week, if you have them (optional)</label>
-  <textarea id="in-times" name="times_note" rows="2"></textarea>
-</div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h12" data-step="12" data-title="About you" data-optional hidden>
-      <h2 id="intake-h12" tabindex="-1">A little more about you.</h2>
-      <p class="help">All optional. This helps your biblical counselor prepare and helps us reach you.</p>
-      
-<div class="field">
-  <label for="in-dob">Date of birth</label>
-  <input id="in-dob" name="date_of_birth" type="date" autocomplete="bday" >
-  <p class="err" id="in-dob-err" hidden></p>
-</div>
-      <h3 class="sub">Sex</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Sex">
-  
-<label class="tile"><input type="radio" name="sex" value="Male"><span>Male</span></label>
-  
-<label class="tile"><input type="radio" name="sex" value="Female"><span>Female</span></label>
-</div>
-      <div style="margin-top:20px">
-      
-<div class="field">
-  <label for="in-street">Street address</label>
-  <input id="in-street" name="street" type="text" autocomplete="street-address" >
-  <p class="err" id="in-street-err" hidden></p>
-</div>
-      <div class="row2">
-        
-<div class="field">
-  <label for="in-city">City</label>
-  <input id="in-city" name="city" type="text" autocomplete="address-level2" >
-  <p class="err" id="in-city-err" hidden></p>
-</div>
-        
-<div class="field">
-  <label for="in-state">State</label>
-  <input id="in-state" name="state" type="text" autocomplete="address-level1" >
-  <p class="err" id="in-state-err" hidden></p>
-</div>
-      </div>
-      
-<div class="field">
-  <label for="in-zip">ZIP code</label>
-  <input id="in-zip" name="zip" type="text" autocomplete="postal-code" >
-  <p class="err" id="in-zip-err" hidden></p>
-</div>
-      <div class="row2">
-        
-<div class="field">
-  <label for="in-work">Employer or occupation</label>
-  <input id="in-work" name="occupation" type="text" >
-  <p class="err" id="in-work-err" hidden></p>
-</div>
-        
-<div class="field">
-  <label for="in-hours">Hours per week at work</label>
-  <input id="in-hours" name="work_hours" type="number" min="0" max="168" inputmode="numeric">
-  <p class="err" id="in-hours-err" hidden></p>
-</div>
-      </div>
-      
-<div class="field">
-  <label for="in-heard">How did you hear about The Forge?</label>
-  <input id="in-heard" name="heard_about" type="text" >
-  <p class="err" id="in-heard-err" hidden></p>
-</div>
-      </div>
-      <h3 class="sub">Military or first responder service</h3>
-
-<div class="tiles" role="group" aria-label="Military or first responder service">
-  
-<label class="tile"><input type="checkbox" name="service" value="Active duty"><span>Active duty</span></label>
-  
-<label class="tile"><input type="checkbox" name="service" value="Veteran"><span>Veteran</span></label>
-  
-<label class="tile"><input type="checkbox" name="service" value="First responder"><span>First responder</span></label>
-  
-<label class="tile"><input type="checkbox" name="service" value="None of these"><span>None of these</span></label>
-</div>
-      <h3 class="sub">Branch, if you served</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Branch, if you served">
-  
-<label class="tile"><input type="radio" name="branch" value="Air Force"><span>Air Force</span></label>
-  
-<label class="tile"><input type="radio" name="branch" value="Army"><span>Army</span></label>
-  
-<label class="tile"><input type="radio" name="branch" value="Coast Guard"><span>Coast Guard</span></label>
-  
-<label class="tile"><input type="radio" name="branch" value="Marine Corps"><span>Marine Corps</span></label>
-  
-<label class="tile"><input type="radio" name="branch" value="Navy"><span>Navy</span></label>
-  
-<label class="tile"><input type="radio" name="branch" value="Space Force"><span>Space Force</span></label>
-</div>
-      <p class="err step-err" hidden></p>
-      <div class="wactions">
-        <button class="btn btn-outline" type="button" data-back>Back</button>
-        <button class="btn" type="button" data-next>Next</button>
-      </div>
-    </div>
-
-    <div class="wstep" role="group" aria-labelledby="intake-h13" data-step="13" data-title="Contact" hidden>
-      <h2 id="intake-h13" tabindex="-1">How can we reach you?</h2>
-      
+    <div class="wstep" role="group" aria-labelledby="intake-h5" data-step="5" data-title="About you" hidden>
+      <h2 id="intake-h5" tabindex="-1">About you.</h2>
+      <p class="help">We need your name, email, and phone so we can reach you. Everything else here is optional.</p>
       <div class="row2">
       
 <div class="field">
@@ -735,15 +358,81 @@
   <p class="err" id="in-phone-err" hidden></p>
 </div>
     </div>
-    <h3 class="sub">Best way to reach you <span class="opt">(optional)</span></h3>
     
-<div class="tiles" role="radiogroup" aria-label="Best way to reach you">
+<div class="field">
+  <label for="in-dob">Date of birth</label>
+  <input id="in-dob" name="date_of_birth" type="date" autocomplete="bday" >
+  <p class="err" id="in-dob-err" hidden></p>
+</div>
+    <h3 class="sub">Sex</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Sex">
   
-<label class="tile"><input type="radio" name="contact_pref" value="Phone call"><span>Phone call</span></label>
+<label class="tile"><input type="radio" name="sex" value="Male"><span>Male</span></label>
   
-<label class="tile"><input type="radio" name="contact_pref" value="Text message"><span>Text message</span></label>
+<label class="tile"><input type="radio" name="sex" value="Female"><span>Female</span></label>
+</div>
+    <div style="margin-top:20px">
+    
+<div class="field">
+  <label for="in-street">Address</label>
+  <input id="in-street" name="street" type="text" autocomplete="street-address" >
+  <p class="err" id="in-street-err" hidden></p>
+</div>
+    <div class="row2">
+      
+<div class="field">
+  <label for="in-city">City</label>
+  <input id="in-city" name="city" type="text" autocomplete="address-level2" >
+  <p class="err" id="in-city-err" hidden></p>
+</div>
+      
+<div class="field">
+  <label for="in-state">State</label>
+  <input id="in-state" name="state" type="text" autocomplete="address-level1" >
+  <p class="err" id="in-state-err" hidden></p>
+</div>
+    </div>
+    
+<div class="field">
+  <label for="in-zip">ZIP code</label>
+  <input id="in-zip" name="zip" type="text" autocomplete="postal-code" >
+  <p class="err" id="in-zip-err" hidden></p>
+</div>
+    <div class="row2">
+      
+<div class="field">
+  <label for="in-work">Employer or occupation</label>
+  <input id="in-work" name="occupation" type="text" >
+  <p class="err" id="in-work-err" hidden></p>
+</div>
+      
+<div class="field">
+  <label for="in-hours">Hours per week at occupation</label>
+  <input id="in-hours" name="work_hours" type="number" min="0" max="168" inputmode="numeric">
+  <p class="err" id="in-hours-err" hidden></p>
+</div>
+    </div>
+    
+<div class="field">
+  <label for="in-heard">How did you hear about The Forge?</label>
+  <input id="in-heard" name="heard_about" type="text" >
+  <p class="err" id="in-heard-err" hidden></p>
+</div>
+    </div>
+    <h3 class="sub">Military service?</h3>
+
+<div class="tiles" role="group" aria-label="Military service?">
   
-<label class="tile"><input type="radio" name="contact_pref" value="Email"><span>Email</span></label>
+<label class="tile"><input type="checkbox" name="service" value="Active duty"><span>Active duty</span></label>
+  
+<label class="tile"><input type="checkbox" name="service" value="Veteran"><span>Veteran</span></label>
+</div>
+    
+<div class="field">
+  <label for="in-branch">Branch of service</label>
+  <input id="in-branch" name="branch" type="text" >
+  <p class="err" id="in-branch-err" hidden></p>
 </div>
       <p class="err step-err" hidden></p>
       <div class="wactions">
@@ -752,8 +441,290 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h14" data-step="14" data-title="Review" data-review hidden>
-      <h2 id="intake-h14" tabindex="-1">Review and send</h2>
+    <div class="wstep" role="group" aria-labelledby="intake-h6" data-step="6" data-title="Home and family" data-optional hidden>
+      <h2 id="intake-h6" tabindex="-1">Home and family.</h2>
+      <p class="help">All optional. Skip anything that does not apply.</p>
+      <h3 class="sub">Marital status</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Marital status">
+  
+<label class="tile"><input type="radio" name="marital" value="Single"><span>Single</span></label>
+  
+<label class="tile"><input type="radio" name="marital" value="Engaged"><span>Engaged</span></label>
+  
+<label class="tile"><input type="radio" name="marital" value="Married"><span>Married</span></label>
+  
+<label class="tile"><input type="radio" name="marital" value="Remarried"><span>Remarried</span></label>
+  
+<label class="tile"><input type="radio" name="marital" value="Separated"><span>Separated</span></label>
+  
+<label class="tile"><input type="radio" name="marital" value="Divorced"><span>Divorced</span></label>
+  
+<label class="tile"><input type="radio" name="marital" value="Widowed"><span>Widowed</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-when">If divorced or widowed, when?</label>
+  <input id="in-when" name="divorced_widowed_when" type="text" >
+  <p class="err" id="in-when-err" hidden></p>
+</div>
+      <div class="row2" style="margin-top:20px">
+        
+<div class="field">
+  <label for="in-spouse">If married, your spouse’s full name</label>
+  <input id="in-spouse" name="spouse_name" type="text" >
+  <p class="err" id="in-spouse-err" hidden></p>
+</div>
+        
+<div class="field">
+  <label for="in-years">If married, how long?</label>
+  <input id="in-years" name="years_married" type="text" >
+  <p class="err" id="in-years-err" hidden></p>
+</div>
+      </div>
+      <h3 class="sub">Is your spouse in favor of you coming to biblical counseling?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Is your spouse in favor of you coming to biblical counseling?">
+  
+<label class="tile"><input type="radio" name="spouse_favor" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="spouse_favor" value="No"><span>No</span></label>
+</div>
+      <h3 class="sub">Is your spouse willing to come to biblical counseling, if needed?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Is your spouse willing to come to biblical counseling, if needed?">
+  
+<label class="tile"><input type="radio" name="spouse_willing" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="spouse_willing" value="No"><span>No</span></label>
+</div>
+      <div style="margin-top:20px">
+      
+<div class="field">
+  <label for="in-kids">Do you have any children? If so, their ages</label>
+  <textarea id="in-kids" name="children" rows="2"></textarea>
+</div>
+      
+<div class="field">
+  <label for="in-kids2">If applicable, describe your relationship with your children</label>
+  <textarea id="in-kids2" name="children_relationship" rows="3"></textarea>
+</div>
+      </div>
+      <p class="err step-err" hidden></p>
+      <div class="wactions">
+        <button class="btn btn-outline" type="button" data-back>Back</button>
+        <button class="btn" type="button" data-next>Next</button>
+      </div>
+    </div>
+
+    <div class="wstep" role="group" aria-labelledby="intake-h7" data-step="7" data-title="Health and history" data-optional hidden>
+      <h2 id="intake-h7" tabindex="-1">Health and history.</h2>
+      <p class="help">All optional.</p>
+      <h3 class="sub">Physical condition now</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Physical condition now">
+  
+<label class="tile"><input type="radio" name="physical" value="Poor"><span>Poor</span></label>
+  
+<label class="tile"><input type="radio" name="physical" value="Fair"><span>Fair</span></label>
+  
+<label class="tile"><input type="radio" name="physical" value="Average"><span>Average</span></label>
+  
+<label class="tile"><input type="radio" name="physical" value="Good"><span>Good</span></label>
+  
+<label class="tile"><input type="radio" name="physical" value="Great"><span>Great</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-phys">Please explain</label>
+  <input id="in-phys" name="physical_explain" type="text" >
+  <p class="err" id="in-phys-err" hidden></p>
+</div>
+      <h3 class="sub">Emotional condition now</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Emotional condition now">
+  
+<label class="tile"><input type="radio" name="emotional" value="Poor"><span>Poor</span></label>
+  
+<label class="tile"><input type="radio" name="emotional" value="Fair"><span>Fair</span></label>
+  
+<label class="tile"><input type="radio" name="emotional" value="Average"><span>Average</span></label>
+  
+<label class="tile"><input type="radio" name="emotional" value="Good"><span>Good</span></label>
+  
+<label class="tile"><input type="radio" name="emotional" value="Great"><span>Great</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-emo">Please explain</label>
+  <input id="in-emo" name="emotional_explain" type="text" >
+  <p class="err" id="in-emo-err" hidden></p>
+</div>
+      <h3 class="sub">Have you ever seen a psychologist or psychiatrist, or received counseling?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Have you ever seen a psychologist or psychiatrist, or received counseling?">
+  
+<label class="tile"><input type="radio" name="seen_before" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="seen_before" value="No"><span>No</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-seen">If yes, when, for what reason, and what was the outcome?</label>
+  <input id="in-seen" name="seen_before_details" type="text" >
+  <p class="err" id="in-seen-err" hidden></p>
+</div>
+      <h3 class="sub">Do you have a current or past problem with alcohol or drug abuse?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Do you have a current or past problem with alcohol or drug abuse?">
+  
+<label class="tile"><input type="radio" name="substances" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="substances" value="No"><span>No</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-subs">If so, please explain</label>
+  <input id="in-subs" name="substances_details" type="text" >
+  <p class="err" id="in-subs-err" hidden></p>
+</div>
+      
+<div class="field">
+  <label for="in-events">Recent significant events (job loss, birth, death, successes, etc.)</label>
+  <textarea id="in-events" name="recent_events" rows="3"></textarea>
+</div>
+      <p class="err step-err" hidden></p>
+      <div class="wactions">
+        <button class="btn btn-outline" type="button" data-back>Back</button>
+        <button class="btn" type="button" data-next>Next</button>
+      </div>
+    </div>
+
+    <div class="wstep" role="group" aria-labelledby="intake-h8" data-step="8" data-title="Faith" data-optional hidden>
+      <h2 id="intake-h8" tabindex="-1">Faith.</h2>
+      <p class="help">Faith is part of biblical counseling. Some people have questions, doubts, or painful experiences with it, and for others it is not an issue. Answer what you are comfortable with.</p>
+      
+<div class="field">
+  <label for="in-aff">Religious or spiritual affiliation, if any</label>
+  <input id="in-aff" name="affiliation" type="text" >
+  <p class="err" id="in-aff-err" hidden></p>
+</div>
+      
+<div class="field">
+  <label for="in-jesus">Do you believe in God? Who is Jesus Christ to you?</label>
+  <textarea id="in-jesus" name="who_is_jesus" rows="3"></textarea>
+</div>
+      <h3 class="sub">Do you know with certainty that you would enter heaven upon your death?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Do you know with certainty that you would enter heaven upon your death?">
+  
+<label class="tile"><input type="radio" name="heaven" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="heaven" value="No"><span>No</span></label>
+</div>
+      <h3 class="sub">Any past or present involvement with the occult (for example Ouija boards, witchcraft, New Age practices, séances, fortune telling, or other)?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Any past or present involvement with the occult (for example Ouija boards, witchcraft, New Age practices, séances, fortune telling, or other)?">
+  
+<label class="tile"><input type="radio" name="occult" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="occult" value="No"><span>No</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-occult">If so, please explain</label>
+  <input id="in-occult" name="occult_details" type="text" >
+  <p class="err" id="in-occult-err" hidden></p>
+</div>
+      
+<div class="field">
+  <label for="in-faithchg">Recent changes (negative or positive) related to your religious faith?</label>
+  <input id="in-faithchg" name="faith_changes" type="text" >
+  <p class="err" id="in-faithchg-err" hidden></p>
+</div>
+      <h3 class="sub">Do you pray or meditate?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Do you pray or meditate?">
+  
+<label class="tile"><input type="radio" name="prays" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="prays" value="No"><span>No</span></label>
+</div>
+      <h3 class="sub">Do you read the Bible?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Do you read the Bible?">
+  
+<label class="tile"><input type="radio" name="reads_bible" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="reads_bible" value="No"><span>No</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-habit">How often, and what does that time look like?</label>
+  <input id="in-habit" name="prayer_habit" type="text" >
+  <p class="err" id="in-habit-err" hidden></p>
+</div>
+      <h3 class="sub">Do you attend church?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Do you attend church?">
+  
+<label class="tile"><input type="radio" name="church" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="church" value="No"><span>No</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-church">Church name</label>
+  <input id="in-church" name="church_name" type="text" >
+  <p class="err" id="in-church-err" hidden></p>
+</div>
+      <h3 class="sub">Have you spoken to your pastor or a church leader about your concerns?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Have you spoken to your pastor or a church leader about your concerns?">
+  
+<label class="tile"><input type="radio" name="spoke_pastor" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="spoke_pastor" value="No"><span>No</span></label>
+</div>
+      <p class="err step-err" hidden></p>
+      <div class="wactions">
+        <button class="btn btn-outline" type="button" data-back>Back</button>
+        <button class="btn" type="button" data-next>Next</button>
+      </div>
+    </div>
+
+    <div class="wstep" role="group" aria-labelledby="intake-h9" data-step="9" data-title="In your own words" data-optional hidden>
+      <h2 id="intake-h9" tabindex="-1">In your own words.</h2>
+      <p class="help">A few sentences is plenty. Share only what you are comfortable with.</p>
+      
+<div class="field">
+  <label for="in-other">Any other concerns, if you did not see them in the list earlier? (write in)</label>
+  <textarea id="in-other" name="other_concerns" rows="2"></textarea>
+</div>
+      
+<div class="field">
+  <label for="in-story">What brings you to biblical counseling at The Forge? Describe the struggles you face related to the concerns you chose.</label>
+  <textarea id="in-story" name="what_brought_you" rows="6"></textarea>
+</div>
+      
+<div class="field">
+  <label for="in-tried">What have you done on your own to resolve the problem(s), and what are you hoping we can do for you?</label>
+  <textarea id="in-tried" name="tried_and_hopes" rows="5"></textarea>
+</div>
+      
+<div class="field">
+  <label for="in-times">Your three best times for counseling during the week</label>
+  <textarea id="in-times" name="best_times" rows="2"></textarea>
+</div>
+      <p class="err step-err" hidden></p>
+      <div class="wactions">
+        <button class="btn btn-outline" type="button" data-back>Back</button>
+        <button class="btn" type="button" data-next>Next</button>
+      </div>
+    </div>
+
+    <div class="wstep" role="group" aria-labelledby="intake-h10" data-step="10" data-title="Review" data-review hidden>
+      <h2 id="intake-h10" tabindex="-1">Review and send</h2>
       <p class="help">Check your answers, then send them to us.</p>
       <dl class="summary" data-summary></dl>
       <div class="field check"><label class="check-label"><input type="checkbox" name="agreement" value="yes" required> <span>I understand The Forge offers biblical counseling and is not a licensed counseling agency. I have read the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.<span class="req" aria-hidden="true"> *</span></span></label><p class="err" id="intake-agree-err" hidden></p></div>
@@ -771,21 +742,22 @@
   </div>
 </section>
 
+<section class="band-light">
+  <div class="container split">
+    <div>
+      <h2>Take the first step.</h2>
+      <p>Biblical counseling at The Forge offers guidance and truth to help men resolve difficulties, ease pain, confront sin, and make wise decisions, and it points men toward genuine faith in Jesus Christ.</p>
+      <p>Share only what you’re comfortable with. <strong>After you reach out, we’ll follow up to arrange your session.</strong> Your biblical counselor will ask for anything else when you meet.</p>
+      <p>Want to know more first? <a href="counseling.html">See how biblical counseling works and meet our biblical counselors.</a></p>
+    </div>
+    <figure class="photo " style="--ar:4 / 3"><img src="img/photos/men-discussion.jpg" alt="Two men talking over coffee" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
+
 </main>
 
 <footer class="site-footer">
-  <div class="footer-cta">
-    <div class="container">
-      <div>
-        <h2>Not sure where to start?</h2>
-        <p>Answer a few questions and we’ll follow up to arrange your first session. Everything you share is confidential.</p>
-      </div>
-      <div class="btn-row">
-        <a class="btn" href="talk.html#request">Set Up a Session</a>
-        <a class="btn btn-outline" href="tel:+19132146914">Call (913) 214-6914</a>
-      </div>
-    </div>
-  </div>
+  
 
     <div class="crisis-strip">
     <div class="container">
@@ -796,7 +768,7 @@
   <div class="container footer-main">
     <div class="footer-brand">
       <img src="img/logo/footer-wordmark.png" alt="The Forge" width="210" height="48">
-      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and faithful leaders.</p>
+      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
       
 <ul class="social" aria-label="Follow The Forge">
   <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
@@ -809,11 +781,11 @@
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar">Calendar</a></li>
         <li><a href="leaders.html">Leader Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
+        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
         <li><a href="about.html">About</a></li>
-        <li><a href="impact.html">Impact</a></li>
+        <li><a href="get-involved.html">Get Involved</a></li>
         <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
     </nav>
@@ -832,7 +804,7 @@
   </div>
 </footer>
 <script src="js/forms-config.js"></script>
-<script src="js/main.js?v=3"></script>
+<script src="js/main.js?v=6"></script>
 <script src="js/forms.js?v=5"></script>
 </body>
 </html>
