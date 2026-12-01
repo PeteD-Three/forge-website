@@ -9,6 +9,7 @@
 window.FORGE_FORMS = {
   endpoints: {
     intake: '',
+    message: '',
     leader: '',
     groups: '',
     newsletter: '',
