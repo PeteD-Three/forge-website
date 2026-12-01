@@ -27,6 +27,13 @@
 *, *::before, *::after { box-sizing: border-box; border-radius: 0; }
 [hidden] { display: none !important; }
 html { scroll-padding-top: calc(var(--header-h) + 16px); }
+/* Scrollbar: dark track like the header and footer, slim green handle that turns
+   yellow on hover (Chrome, Edge, Safari). Firefox only takes the two colors. */
+::-webkit-scrollbar { width: 12px; height: 12px; }
+::-webkit-scrollbar-track { background: var(--ink); }
+::-webkit-scrollbar-thumb { background: var(--sage); border: 3px solid var(--ink); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover, ::-webkit-scrollbar-thumb:active { background: var(--yellow); }
+@-moz-document url-prefix() { html { scrollbar-color: var(--sage) var(--ink); } }
 body {
   margin: 0; background: var(--ink); color: var(--white);
   font: 400 var(--t-base)/1.6 "Roboto", Arial, Helvetica, sans-serif;
