@@ -594,6 +594,11 @@ details.acc[open] summary::after { content: "\2013"; }
 .center .newsletter .nl-row { margin-inline: auto; }
 .newsletter .form-status { margin-top: 14px; max-width: 560px; }
 
+/* Simple page title band for plain pages (Privacy): no photo hero. */
+.page-head { padding-block: 56px 36px; background: var(--ink); color: #fff; border-bottom: 1px solid var(--line); }
+.page-head h1 { margin: 0 0 .35em; font-size: var(--t-h2); }
+.page-head p { margin: 0; color: #d9dcd6; }
+
 /* Legal / long text */
 .prose { max-width: 720px; }
 .prose h2 { margin-top: 2em; font-size: var(--t-h3); }
