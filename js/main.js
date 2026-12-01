@@ -130,6 +130,25 @@
     setTimeout(function () { ready = true; run(); }, 1600); // after the hero has animated in
   }
 
+  // YouTube videos: show the thumbnail until clicked, then swap in the player
+  // (privacy-enhanced youtube-nocookie domain). Without JS the link opens YouTube.
+  document.querySelectorAll('.video[data-yt]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var id = link.getAttribute('data-yt');
+      var box = document.createElement('div');
+      box.className = link.className + ' is-playing';
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1';
+      frame.title = (link.getAttribute('aria-label') || 'Video').replace('Play video: ', '');
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      frame.allowFullscreen = true;
+      box.appendChild(frame);
+      link.replaceWith(box);
+      frame.focus();
+    });
+  });
+
   // Parallax: the hero photo moves at a quarter of the scroll speed, and photo bands
   // further down the page (.photo-band) drift gently as they pass. Off when the
   // visitor's device asks for reduced motion.
