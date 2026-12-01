@@ -594,13 +594,13 @@ details.acc[open] summary::after { content: "\2013"; }
 .center .newsletter .nl-row { margin-inline: auto; }
 .newsletter .form-status { margin-top: 14px; max-width: 560px; }
 
-/* Simple page title band for plain pages (Privacy): no photo hero. */
-.page-head { padding-block: 56px 36px; background: var(--ink); color: #fff; border-bottom: 1px solid var(--line); }
-.page-head h1 { margin: 0 0 .35em; font-size: var(--t-h2); }
-.page-head p { margin: 0; color: #d9dcd6; }
+/* Plain pages (Privacy): just a title at the top of the text, no hero. */
+.page-title { margin: 0 0 .6em; font-size: var(--t-h2); }
 
 /* Legal / long text */
-.prose { max-width: 720px; }
+/* Long text: the page keeps the full content width (lined up with the header) but the text
+   itself stays left-aligned at a readable 720px. */
+.prose > * { max-width: 720px; }
 .prose h2 { margin-top: 2em; font-size: var(--t-h3); }
 .prose li { margin-bottom: 6px; }
 
