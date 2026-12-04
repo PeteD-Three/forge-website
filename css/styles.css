@@ -441,7 +441,7 @@ details.acc[open] summary::after { content: "\2013"; }
 .hero-paths { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 56px; }
 .hero-path { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; min-height: 210px; padding: 24px 20px 20px; overflow: hidden; background: var(--sage); color: #fff; text-decoration: none; border: 0; border-bottom: 3px solid transparent; outline: 2px solid transparent; outline-offset: -2px; transition: border-color .2s, transform .25s ease, outline-color .5s ease; }
 .hero-path-icon { display: block; margin-bottom: 16px; color: #fff; line-height: 0; }
-.hero-path-icon svg { display: block; }
+.hero-path-icon svg { display: block; width: 60px; height: 60px; stroke-width: 1.4; }
 .hero-path-text { display: flex; flex-direction: column; gap: 4px; padding-right: 48px; }
 .hero-path strong { color: var(--yellow); font-size: var(--t-lg); line-height: 1.2; }
 .hero-path small { color: #d9dcd6; font-size: var(--t-sm); line-height: 1.45; }
@@ -468,7 +468,7 @@ details.acc[open] summary::after { content: "\2013"; }
   .hero-path strong { min-height: 2.4em; } /* two-line titles keep the icons level across the row */
   .hero-path-text { padding-right: 36px; }
   .hero-path-icon { margin-bottom: 10px; }
-  .hero-path-icon svg { width: 26px; height: 26px; }
+  .hero-path-icon svg { width: 40px; height: 40px; }
   .hero-path-arrow { right: 10px; bottom: 12px; width: 30px; height: 30px; }
 }
 
@@ -778,3 +778,8 @@ details.acc[open] summary::after { content: "\2013"; }
 .hero.hero-compact { min-height: 0; padding-block: clamp(40px, 5vw, 64px); }
 #help { padding-top: clamp(32px, 4vw, 48px); }
 #help .section-head { margin-bottom: 24px; }
+
+/* Events sections show only the calendar panel until the new events layout is built. */
+.section-head + .events-all { margin-top: 0; padding-top: 0; border-top: 0; }
+.band-light .events-all .btn-outline { color: var(--ink); border-color: var(--ink); }
+.band-light .events-all .btn-outline:hover { background: var(--ink); color: var(--yellow); }
