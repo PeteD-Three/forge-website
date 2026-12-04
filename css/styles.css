@@ -439,9 +439,9 @@ details.acc[open] summary::after { content: "\2013"; }
 
 /* Home hero: four ways in, as black-and-white photo tiles along the bottom of the hero. */
 .hero-paths { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 56px; }
-.hero-path { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; min-height: 210px; padding: 20px; overflow: hidden; background: var(--ink-2); color: #fff; text-decoration: none; border: 0; border-bottom: 3px solid transparent; outline: 2px solid transparent; outline-offset: -2px; transition: border-color .2s, transform .25s ease, outline-color .5s ease; }
-.hero-path img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05) brightness(.8); transition: transform .5s ease, filter .4s ease; }
-.hero-path::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgba(10, 10, 10, .92) 0%, rgba(10, 10, 10, .55) 55%, rgba(10, 10, 10, .2) 100%); }
+.hero-path { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; min-height: 210px; padding: 24px 20px 20px; overflow: hidden; background: var(--sage); color: #fff; text-decoration: none; border: 0; border-bottom: 3px solid transparent; outline: 2px solid transparent; outline-offset: -2px; transition: border-color .2s, transform .25s ease, outline-color .5s ease; }
+.hero-path-icon { display: block; margin-bottom: 16px; color: #fff; line-height: 0; }
+.hero-path-icon svg { display: block; }
 .hero-path-text { display: flex; flex-direction: column; gap: 4px; padding-right: 48px; }
 .hero-path strong { color: var(--yellow); font-size: var(--t-lg); line-height: 1.2; }
 .hero-path small { color: #d9dcd6; font-size: var(--t-sm); line-height: 1.45; }
@@ -450,7 +450,6 @@ details.acc[open] summary::after { content: "\2013"; }
 .hero-path-arrow { position: absolute; right: 16px; bottom: 20px; display: grid; place-items: center; width: 36px; height: 36px; border: 1px solid rgba(255, 255, 255, .55); color: #fff; transition: background .2s, border-color .2s, color .2s; }
 .hero-path:hover, .hero-path:focus-visible { border-bottom-color: var(--yellow); color: #fff; text-decoration: none; }
 /* On hover the photo turns to full color, dimmed slightly so it isn't too bright under the text. */
-.hero-path:hover img, .hero-path:focus-visible img { transform: scale(1.05); filter: grayscale(0) contrast(1.05) brightness(.55); }
 .hero-path:hover .hero-path-arrow, .hero-path:focus-visible .hero-path-arrow { background: var(--yellow); border-color: var(--yellow); color: #000; }
 .hero-path:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
 /* "Three ways to reach us" cards: an icon to the left of each title. */
@@ -466,7 +465,10 @@ details.acc[open] summary::after { content: "\2013"; }
   .hero-path { min-height: 150px; padding: 14px; }
   .hero-path small { display: none; }
   .hero-path strong { font-size: var(--t-base); }
+  .hero-path strong { min-height: 2.4em; } /* two-line titles keep the icons level across the row */
   .hero-path-text { padding-right: 36px; }
+  .hero-path-icon { margin-bottom: 10px; }
+  .hero-path-icon svg { width: 26px; height: 26px; }
   .hero-path-arrow { right: 10px; bottom: 12px; width: 30px; height: 30px; }
 }
 
@@ -520,10 +522,10 @@ details.acc[open] summary::after { content: "\2013"; }
 }
 
 /* Crisis help */
-.crisis-band { background: var(--yellow); color: #000; padding-block: 32px; }
-.crisis-band h2 { margin-bottom: 6px; color: #000; font-size: var(--t-h3); }
+.crisis-band { background: var(--yellow); color: #000; padding-block: 18px; }
+.crisis-band h2 { margin-bottom: 4px; color: #000; font-size: var(--t-lg); }
 .crisis-band p { margin: 0; }
-.crisis-inner { display: grid; grid-template-columns: 1.2fr auto; gap: 16px 40px; align-items: center; }
+.crisis-inner { display: grid; grid-template-columns: 1.2fr auto; gap: 8px 40px; align-items: center; }
 .crisis-inner .btn-row { margin: 0; }
 .crisis-note { grid-column: 1 / -1; font-size: var(--t-sm); }
 .crisis-strip { padding-block: 16px; background: var(--yellow); color: #000; font-size: var(--t-base); line-height: 1.5; }
@@ -757,3 +759,22 @@ details.acc[open] summary::after { content: "\2013"; }
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Phones and tablets: the Menu button holds the links, but Talk With Someone stays in the header, one tap away. */
+.header-talk { display: none; }
+@media (max-width: 1000px) {
+  .header-talk { display: inline-block; margin-left: auto; padding: 11px 16px; white-space: nowrap; }
+  .site-header:not(.open) .header-talk + .menu-toggle { margin-left: 0; }
+  .site-header.open .header-talk { display: none; } /* the open menu already starts with this button */
+}
+@media (max-width: 480px) {
+  .site-header .bar { gap: 10px; }
+  .logo img { height: 40px; }
+  .header-talk { padding: 7px 10px; max-width: 104px; font-size: 12px; line-height: 1.2; letter-spacing: .04em; text-align: center; white-space: normal; }
+  .menu-toggle { padding: 11px 12px; }
+}
+
+/* How Can We Help You? page: a short hero so the ways to reach us are on screen straight away. */
+.hero.hero-compact { min-height: 0; padding-block: clamp(40px, 5vw, 64px); }
+#help { padding-top: clamp(32px, 4vw, 48px); }
+#help .section-head { margin-bottom: 24px; }

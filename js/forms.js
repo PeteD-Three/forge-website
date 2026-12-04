@@ -84,11 +84,18 @@
     var name = form.getAttribute('data-form');
     var endpoint = (cfg.endpoints || {})[name];
     var data = new FormData(form);
+    // Hidden trap field: people never see it, bots fill it. Pretend it worked and send nothing.
+    if (data.get('website')) { succeed(form, false); return; }
     data.delete('website');
     data.append('_form', name);
     data.append('_page', location.pathname.split('/').pop() || 'index.html');
 
-    if (!endpoint) {              // preview mode
+    // Netlify Forms: the form is registered by its HTML attributes (data-netlify); we post it
+    // back to the site in the format Netlify expects. Not on localhost or the old GitHub Pages
+    // review site, which cannot receive it, so those stay in preview mode.
+    var netlify = !!cfg.netlify && !/^(localhost|127\.0\.0\.1|\[::1\])$|github\.io$/.test(location.hostname) && location.protocol !== 'file:';
+
+    if (!endpoint && !netlify) {  // preview mode
       try { console.info('[forge forms] preview submit:', name, Object.fromEntries(data)); } catch (e) {}
       succeed(form, true);
       return;
@@ -97,7 +104,10 @@
     var btn = $('button[type=submit]', form);
     if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = 'Sending…'; }
     status(form, '', '');
-    fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+    var request = netlify
+      ? fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() })
+      : fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+    request
       .then(function (res) { if (!res.ok) throw new Error(res.status); succeed(form, false); })
       .catch(function () {
         var how = (cfg.fallbackEmail || '') + (cfg.fallbackPhone ? ' or ' + cfg.fallbackPhone : '');
@@ -188,12 +198,28 @@
     function next() {
       var step = steps[current];
       var err = $('.step-err', step);
-      var needsChoice = $('.tiles', step) && !step.hasAttribute('data-optional') && !$('.field', step);
-      if (needsChoice) {
-        // Every tile group on a required step needs an answer, except groups marked optional by their heading.
-        var groups = $$('.tiles', step).filter(function (g) { var h = g.previousElementSibling; return !(h && /optional/i.test(h.textContent)); });
-        var missing = groups.some(function (g) { return !$('input:checked', g); });
-        if (missing) { err.textContent = 'Please choose an option to continue.'; err.hidden = false; return; }
+      if ($('.tiles', step) && !step.hasAttribute('data-optional')) {
+        // Every tile group needs an answer, except groups marked optional by their heading and
+        // groups that only apply to some people (data-required-if="question:Answer,Answer").
+        var groups = $$('.tiles', step).filter(function (g) {
+          var h = g.previousElementSibling;
+          if (h && /optional/i.test(h.textContent)) return false;
+          var cond = g.getAttribute('data-required-if');
+          if (cond) {
+            var parts = cond.split(':');
+            var picked = $('input[name="' + parts[0] + '"]:checked', form);
+            return !!picked && parts[1].split(',').indexOf(picked.value) !== -1;
+          }
+          return true;
+        });
+        var missing = groups.filter(function (g) { return !$('input:checked', g); })[0];
+        if (missing) {
+          err.textContent = 'Please answer each question to continue.';
+          err.hidden = false;
+          var q = missing.previousElementSibling;
+          (q && q.classList.contains('sub') ? q : missing).scrollIntoView({ block: 'center', behavior: 'smooth' });
+          return;
+        }
       }
       err.hidden = true;
       if (!validateFields(step)) return;
