@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=35">
+<link rel="stylesheet" href="css/styles.css?v=121">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,48 +20,84 @@
     <a class="logo" href="index.html" aria-label="The Forge home">
       <img src="img/logo/header.png" alt="The Forge" width="150" height="62">
     </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
-      <ul>
+      <div class="mega-wrap">
+      <ul class="nav-top">
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="leaders.html">Leader Equipping</a></li>
+        <li><a href="leaders.html">Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
-        <li class="more">
-          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More</button>
-          <ul class="more-menu" id="more-menu">
-            <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="get-involved.html">Get Involved</a></li>
-          </ul>
-        </li>
       </ul>
+      <div class="mega" id="mega">
+        <div class="mega-inner">
+          <div class="mega-col">
+            <a class="mega-head" href="counseling.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5.5c3-1.2 6-1 9 1 3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z"/><path d="M12 6.5v13"/></svg>Biblical Counseling</a>
+            <ul>
+              <li><a href="counseling.html#biblical">What makes it biblical</a></li>
+              <li><a href="counseling.html#cost">Cost: first session free</a></li>
+              <li><a href="counseling.html#counselors">Our biblical counselors</a></li>
+              <li><a href="talk.html#request">Get started</a></li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <a class="mega-head" href="groups.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.5-5.8 5.5-5.8S14 16.7 14 20"/><path d="M15 14.4c3-.4 6 1.6 6.5 5.6"/></svg>Groups</a>
+            <ul>
+              <li><a href="groups.html#group-finder">Find a group</a></li>
+              <li><a href="groups.html#events">Upcoming events</a></li>
+              <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Full calendar</a></li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <a class="mega-head" href="leaders.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="12" rx="1.5"/><path d="M9 8V5.5h6V8M3 13h18M10.5 12v2.5h3V12"/></svg>Equipping</a>
+            <ul>
+              <li><a href="leaders.html#approach">Our approach</a></li>
+              <li><a href="leaders.html#course">Leader Equipping Course</a></li>
+              <li><a href="leaders.html#join">Join the course</a></li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <a class="mega-head" href="veterans.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Veterans</a>
+            <ul>
+              <li><a href="veterans.html#rally-point">Rally Point</a></li>
+              <li><a href="veterans.html#biblical-counseling">Biblical counseling for veterans</a></li>
+              <li><a href="veterans.html#lead">Lead a Rally Point group</a></li>
+            </ul>
+          </div>
+          <div class="mega-col mega-about">
+            <a class="mega-head" href="about.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 7h13a6 6 0 0 0 6 3.5V12h-5c-1 0-1.8.9-1.8 2v1.5H9.3V14c0-1.1-.8-2-1.8-2H6.5a4 4 0 0 1-4-5z"/><path d="M7.5 20h9l-1.3-4.5H8.8z"/></svg>About The Forge</a>
+            <ul>
+              <li><a href="about.html#story">Our story</a></li>
+              <li><a href="about.html#beliefs">What we believe</a></li>
+              <li><a href="about.html#leadership">Leadership</a></li>
+              <li><a href="get-involved.html#partner">Partners</a></li>
+              <li><a href="get-involved.html">Ways to support</a></li>
+            </ul>
+            <div class="mega-actions">
+              <a class="btn mega-help" href="talk.html#help">Talk With Someone</a>
+              <a class="btn mega-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
       <div class="nav-actions">
-        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
-        <a class="btn" href="talk.html#help">How Can We Help You?</a>
+        <a class="btn" href="talk.html#help">Talk With Someone</a>
       </div>
     </nav>
+    <a class="btn header-talk" href="talk.html#help">Talk With Someone</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="mt-open">Menu</span><span class="mt-close">Close</span><svg class="mt-bars" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="mt-x" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
   </div>
 </header>
 <main id="main">
 
-
-<section class="hero" style="--hero:url(../img/photos/men-discussion.jpg);--hero-pos:center 40%">
-  <div class="container">
-    <p class="eyebrow">Privacy</p>
-    <h1>Privacy policy.</h1>
-    <p class="lead">How The Forge handles the information you share with us.</p>
-    
-  </div>
-</section>
-
 <section class="band-light">
   <div class="container prose">
-    <p><strong>Last updated: November 2026.</strong> We keep this short and plain. If anything is unclear, contact us and we’ll explain.</p>
+    <h1 class="page-title">Privacy Policy</h1>
+    <p><strong>Last updated: December 2026.</strong></p>
 
     <h2>What we collect</h2>
     <ul>
-      <li><strong>When you ask for biblical counseling:</strong> your name, email, phone number, and the answers you give in the request form (type of biblical counseling, topics, location, preferred biblical counselor, background such as date of birth, address, work, family, health, faith, and military service, what you have tried and hope for, and best times). Every question except your contact details is optional.</li>
+      <li><strong>When you ask for biblical counseling:</strong> your name, email, phone number, and the answers you give in the request form (type of biblical counseling, topics, location, preferred biblical counselor, background such as date of birth, address, work, family, health, faith, and military service, what you have tried and hope for, and best times). The request form asks you to answer every question except a few follow-up lines, such as “Please explain.”</li>
       <li><strong>When you join a course or contact us about groups:</strong> your name, email, optional phone number, your location, and anything you choose to write.</li>
       <li><strong>When you sign up for our newsletter:</strong> your email address.</li>
     </ul>
@@ -87,19 +123,6 @@
 </main>
 
 <footer class="site-footer">
-  <div class="footer-cta">
-    <div class="container">
-      <div>
-        <h2>Not sure where to start?</h2>
-        <p>Call us, send a message, or answer a few questions and we’ll follow up to arrange your first session. Everything you share is confidential.</p>
-      </div>
-      <div class="btn-row">
-        <a class="btn" href="talk.html#help">How Can We Help You?</a>
-        <a class="btn btn-outline" href="tel:+19132146914">Call (913) 214-6914</a>
-      </div>
-    </div>
-  </div>
-
     <div class="crisis-strip">
     <div class="container">
       <strong>Need help right now?</strong>
@@ -109,30 +132,46 @@
   <div class="container footer-main">
     <div class="footer-brand">
       <img src="img/logo/footer-wordmark.png" alt="The Forge" width="210" height="48">
-      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
+      <p>Strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
       
 <ul class="social" aria-label="Follow The Forge">
-  <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
-  <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.6 1.8-1.6h1.5V3.5c-.3 0-1.2-.2-2.3-.2-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z" fill="currentColor"/></svg></a></li>
-  <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.instagram.com/theforge.kc/" target="_blank" rel="noopener" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.facebook.com/theforgekc" target="_blank" rel="noopener" aria-label="The Forge on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.6 1.8-1.6h1.5V3.5c-.3 0-1.2-.2-2.3-.2-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.youtube.com/@TheForgeKC" target="_blank" rel="noopener" aria-label="The Forge on YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.linkedin.com/company/the-forge-initiative-inc/" target="_blank" rel="noopener" aria-label="The Forge on LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6.6" y="10" width="2.2" height="7" fill="currentColor"/><circle cx="7.7" cy="7.4" r="1.3" fill="currentColor"/><path d="M11 10h2.1v1c.5-.8 1.3-1.2 2.4-1.2 2 0 2.9 1.2 2.9 3.4V17h-2.2v-3.4c0-1-.4-1.6-1.3-1.6-1 0-1.7.7-1.7 1.8V17H11z" fill="currentColor"/></svg></a></li>
 </ul>
     </div>
-    <nav aria-label="Footer">
-      <h2>Explore</h2>
+    <nav aria-label="How we help">
+      <h2>How We Help</h2>
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="leaders.html">Leader Equipping</a></li>
+        <li><a href="leaders.html">Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
     </nav>
-    <div>
+    <nav aria-label="About The Forge">
+      <h2>About The Forge</h2>
+      <ul>
+        <li><a href="about.html#story">Our story</a></li>
+        <li><a href="about.html#beliefs">What we believe</a></li>
+        <li><a href="about.html#leadership">Leadership</a></li>
+        <li><a href="get-involved.html#partner">Our partners</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Ways to support">
+      <h2>Ways to support</h2>
+      <ul>
+        <li><a href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a></li>
+        <li><a href="get-involved.html#partner">Partner with us</a></li>
+        <li><a href="groups.html#events">Upcoming events</a></li>
+        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
+      </ul>
+    </nav>
+    <div class="footer-contact">
       <h2>Contact</h2>
       <ul>
+        <li class="footer-where">Kansas City · Tulsa · Online</li>
         <li><a href="tel:+19132146914">(913) 214-6914</a></li>
         <li><a href="mailto:info@theforge.org">info@theforge.org</a></li>
         <li>6480 Sprint Pkwy, Suite I<br>Overland Park, KS 66211</li>
@@ -141,11 +180,12 @@
     </div>
   </div>
   <div class="container footer-legal">
-    <p>© 2026 The Forge Initiative, Inc. A 501(c)(3) charitable organization. The Forge is not a licensed counseling agency.</p>
+    <p>© 2026 The Forge Initiative, Inc. A 501(c)(3) charitable organization. <a href="privacy.html">Privacy Policy</a></p>
+    <p>The Forge is not a licensed counseling agency.</p>
   </div>
 </footer>
-<script src="js/forms-config.js"></script>
-<script src="js/main.js?v=6"></script>
-<script src="js/forms.js?v=5"></script>
+<script src="js/forms-config.js?v=2"></script>
+<script src="js/main.js?v=22"></script>
+<script src="js/forms.js?v=7"></script>
 </body>
 </html>

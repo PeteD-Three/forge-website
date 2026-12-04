@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap">
-<link rel="stylesheet" href="css/styles.css?v=35">
+<link rel="stylesheet" href="css/styles.css?v=121">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -20,38 +20,82 @@
     <a class="logo" href="index.html" aria-label="The Forge home">
       <img src="img/logo/header.png" alt="The Forge" width="150" height="62">
     </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
-      <ul>
+      <div class="mega-wrap">
+      <ul class="nav-top">
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="leaders.html">Leader Equipping</a></li>
+        <li><a href="leaders.html">Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
-        <li class="more">
-          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-menu">More</button>
-          <ul class="more-menu" id="more-menu">
-            <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="get-involved.html">Get Involved</a></li>
-          </ul>
-        </li>
       </ul>
+      <div class="mega" id="mega">
+        <div class="mega-inner">
+          <div class="mega-col">
+            <a class="mega-head" href="counseling.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5.5c3-1.2 6-1 9 1 3-2 6-2.2 9-1v13c-3-1.2-6-1-9 1-3-2-6-2.2-9-1z"/><path d="M12 6.5v13"/></svg>Biblical Counseling</a>
+            <ul>
+              <li><a href="counseling.html#biblical">What makes it biblical</a></li>
+              <li><a href="counseling.html#cost">Cost: first session free</a></li>
+              <li><a href="counseling.html#counselors">Our biblical counselors</a></li>
+              <li><a href="talk.html#request">Get started</a></li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <a class="mega-head" href="groups.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8.5" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.5-5.8 5.5-5.8S14 16.7 14 20"/><path d="M15 14.4c3-.4 6 1.6 6.5 5.6"/></svg>Groups</a>
+            <ul>
+              <li><a href="groups.html#group-finder">Find a group</a></li>
+              <li><a href="groups.html#events">Upcoming events</a></li>
+              <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Full calendar</a></li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <a class="mega-head" href="leaders.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="12" rx="1.5"/><path d="M9 8V5.5h6V8M3 13h18M10.5 12v2.5h3V12"/></svg>Equipping</a>
+            <ul>
+              <li><a href="leaders.html#approach">Our approach</a></li>
+              <li><a href="leaders.html#course">Leader Equipping Course</a></li>
+              <li><a href="leaders.html#join">Join the course</a></li>
+            </ul>
+          </div>
+          <div class="mega-col">
+            <a class="mega-head" href="veterans.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Veterans</a>
+            <ul>
+              <li><a href="veterans.html#rally-point">Rally Point</a></li>
+              <li><a href="veterans.html#biblical-counseling">Biblical counseling for veterans</a></li>
+              <li><a href="veterans.html#lead">Lead a Rally Point group</a></li>
+            </ul>
+          </div>
+          <div class="mega-col mega-about">
+            <a class="mega-head" href="about.html"><svg class="mega-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.5 7h13a6 6 0 0 0 6 3.5V12h-5c-1 0-1.8.9-1.8 2v1.5H9.3V14c0-1.1-.8-2-1.8-2H6.5a4 4 0 0 1-4-5z"/><path d="M7.5 20h9l-1.3-4.5H8.8z"/></svg>About The Forge</a>
+            <ul>
+              <li><a href="about.html#story">Our story</a></li>
+              <li><a href="about.html#beliefs">What we believe</a></li>
+              <li><a href="about.html#leadership">Leadership</a></li>
+              <li><a href="get-involved.html#partner">Partners</a></li>
+              <li><a href="get-involved.html">Ways to support</a></li>
+            </ul>
+            <div class="mega-actions">
+              <a class="btn mega-help" href="talk.html#help">Talk With Someone</a>
+              <a class="btn mega-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      </div>
       <div class="nav-actions">
-        <a class="btn btn-give" href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a>
-        <a class="btn" href="talk.html#help">How Can We Help You?</a>
+        <a class="btn" href="talk.html#help">Talk With Someone</a>
       </div>
     </nav>
+    <a class="btn header-talk" href="talk.html#help">Talk With Someone</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="mt-open">Menu</span><span class="mt-close">Close</span><svg class="mt-bars" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="mt-x" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
   </div>
 </header>
 <main id="main">
 
 
-<section class="hero" style="--hero:url(../img/photos/trusted-friends.jpg);--hero-pos:center 35%">
+<section class="hero hero-compact" style="--hero:url(../img/photos/trusted-friends.jpg);--hero-pos:center 35%">
   <div class="container">
     <p class="eyebrow">Biblical Counseling</p>
-    <h1>How can we help you?</h1>
+    <h1>Talk with someone.</h1>
     <p class="lead">Reach out the way that feels easiest. Everything you share is kept confidential.</p>
-    <div class="btn-row"><a class="btn" href="#help">Ways to reach us</a></div>
   </div>
 </section>
 
@@ -74,30 +118,30 @@
 <section class="band-dark" id="help" aria-labelledby="help-h">
   <div class="container">
     <div class="section-head center">
-      <h2 id="help-h">Three ways to reach us</h2>
+      <h2 id="help-h">How can we help you?</h2>
       <p>Pick whichever feels right. We’ll follow up to arrange your first session with a biblical counselor.</p>
     </div>
-    <div class="grid-3">
+    <div class="grid-3 reach-cards">
       <article class="card">
         <div class="card-body">
-          <h3>Call us</h3>
+          <h3><span class="reach-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>Call us</h3>
           <p>Talk to someone now. If we can’t pick up, leave a voicemail and we’ll call you back.</p>
         </div>
         <div class="card-foot"><a class="btn btn-block" href="tel:+19132146914">Call (913) 214-6914</a></div>
       </article>
       <article class="card">
         <div class="card-body">
-          <h3>Send us a message</h3>
+          <h3><span class="reach-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></span>Send us a message</h3>
           <p>Share your name and how to reach you. Good if you have a question first.</p>
         </div>
         <div class="card-foot"><a class="btn btn-block" href="#message" data-choice="message">Send a message</a></div>
       </article>
       <article class="card">
         <div class="card-body">
-          <h3>Start now</h3>
+          <h3><span class="reach-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="5" y="4" width="14" height="17" rx="1.5"/><path d="M9 4V2.8h6V4M8.5 12.5l2.3 2.3 4.7-4.8"/></svg></span>Set Up a Session</h3>
           <p>Answer a few questions about what you’re facing, one step at a time, and we’ll match you with a biblical counselor.</p>
         </div>
-        <div class="card-foot"><a class="btn btn-block" href="#request" data-choice="request">Start the form</a></div>
+        <div class="card-foot"><a class="btn btn-block" href="#request" data-choice="request">Begin Biblical Counseling</a></div>
       </article>
     </div>
   </div>
@@ -107,7 +151,8 @@
   <div class="container narrow">
     <p><a class="back-link" href="#help" data-choice="">&larr; Other ways to reach us</a></p>
     
-<form class="wizard panel-form" data-form="message" data-success="Thank you. We received your message and will follow up soon." action="#" method="post" novalidate>
+<form class="wizard panel-form" data-form="message" data-success="Thank you. We received your message and will follow up soon." name="message" action="/" method="post" data-netlify="true" data-netlify-honeypot="website" novalidate>
+  <input type="hidden" name="form-name" value="message">
   <p class="notice"><strong>The Forge is not a licensed counseling agency.</strong> We offer biblical counseling grounded in Scripture.</p>
   <div class="row2">
     
@@ -159,7 +204,8 @@
   <div class="container">
     <p><a class="back-link" href="#help" data-choice="">&larr; Other ways to reach us</a></p>
     
-<form class="wizard" data-form="intake" data-wizard data-success="Thank you. We received your request. A Forge biblical counselor will follow up to arrange your first session." action="#" method="post" novalidate>
+<form class="wizard" data-form="intake" data-wizard data-success="Thank you. We received your request. A Forge biblical counselor will follow up to arrange your first session." name="intake" action="/" method="post" data-netlify="true" data-netlify-honeypot="website" novalidate>
+  <input type="hidden" name="form-name" value="intake">
   <ol class="wizard-rail" aria-hidden="true">
     <li class="is-current"><span class="n">1</span><span class="t">Type</span></li>
     <li><span class="n">2</span><span class="t">Topics</span></li>
@@ -194,7 +240,7 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h2" data-step="2" data-title="Topics" data-optional hidden>
+    <div class="wstep" role="group" aria-labelledby="intake-h2" data-step="2" data-title="Topics" hidden>
       <h2 id="intake-h2" tabindex="-1">What are you facing right now?</h2>
       <p class="help">Choose as many as fit. You can share more with your biblical counselor later. If you are having thoughts of suicide, call or text <a href="tel:988">988</a> now.</p>
       
@@ -296,9 +342,9 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h4" data-step="4" data-title="Biblical counselor" data-optional data-filter hidden>
+    <div class="wstep" role="group" aria-labelledby="intake-h4" data-step="4" data-title="Biblical counselor" data-filter hidden>
       <h2 id="intake-h4" tabindex="-1">Which biblical counselor would you like to meet with?</h2>
-      <p class="help">Optional. If you have no preference, we will match you with someone. Assignments depend on availability.</p>
+      <p class="help">If you have no preference, choose No preference and we will match you with someone. Assignments depend on availability.</p>
       <div class="tiles" role="radiogroup" aria-label="Biblical counselor">
       <label class="tile person"><input type="radio" name="counselor" value="No preference" checked><span><strong>No preference</strong><em>Match me</em></span></label>
       
@@ -329,7 +375,7 @@
 
     <div class="wstep" role="group" aria-labelledby="intake-h5" data-step="5" data-title="About you" hidden>
       <h2 id="intake-h5" tabindex="-1">About you.</h2>
-      <p class="help">We need your name, email, and phone so we can reach you. Everything else here is optional.</p>
+      <p class="help">Everything on this page is required except branch of service.</p>
       <div class="row2">
       
 <div class="field">
@@ -375,48 +421,48 @@
     <div style="margin-top:20px">
     
 <div class="field">
-  <label for="in-street">Address</label>
-  <input id="in-street" name="street" type="text" autocomplete="street-address" >
+  <label for="in-street">Address<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-street" name="street" required type="text" autocomplete="street-address" >
   <p class="err" id="in-street-err" hidden></p>
 </div>
     <div class="row2">
       
 <div class="field">
-  <label for="in-city">City</label>
-  <input id="in-city" name="city" type="text" autocomplete="address-level2" >
+  <label for="in-city">City<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-city" name="city" required type="text" autocomplete="address-level2" >
   <p class="err" id="in-city-err" hidden></p>
 </div>
       
 <div class="field">
-  <label for="in-state">State</label>
-  <input id="in-state" name="state" type="text" autocomplete="address-level1" >
+  <label for="in-state">State<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-state" name="state" required type="text" autocomplete="address-level1" >
   <p class="err" id="in-state-err" hidden></p>
 </div>
     </div>
     
 <div class="field">
-  <label for="in-zip">ZIP code</label>
-  <input id="in-zip" name="zip" type="text" autocomplete="postal-code" >
+  <label for="in-zip">ZIP code<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-zip" name="zip" required type="text" autocomplete="postal-code" >
   <p class="err" id="in-zip-err" hidden></p>
 </div>
     <div class="row2">
       
 <div class="field">
-  <label for="in-work">Employer or occupation</label>
-  <input id="in-work" name="occupation" type="text" >
+  <label for="in-work">Employer or occupation<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-work" name="occupation" required type="text" >
   <p class="err" id="in-work-err" hidden></p>
 </div>
       
 <div class="field">
-  <label for="in-hours">Hours per week at occupation</label>
-  <input id="in-hours" name="work_hours" type="number" min="0" max="168" inputmode="numeric">
+  <label for="in-hours">Hours per week at occupation<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-hours" name="work_hours" required type="number" min="0" max="168" inputmode="numeric">
   <p class="err" id="in-hours-err" hidden></p>
 </div>
     </div>
     
 <div class="field">
-  <label for="in-heard">How did you hear about The Forge?</label>
-  <input id="in-heard" name="heard_about" type="text" >
+  <label for="in-heard">How did you hear about The Forge?<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-heard" name="heard_about" required type="text" >
   <p class="err" id="in-heard-err" hidden></p>
 </div>
     </div>
@@ -427,6 +473,8 @@
 <label class="tile"><input type="checkbox" name="service" value="Active duty"><span>Active duty</span></label>
   
 <label class="tile"><input type="checkbox" name="service" value="Veteran"><span>Veteran</span></label>
+  
+<label class="tile"><input type="checkbox" name="service" value="No military service"><span>No military service</span></label>
 </div>
     
 <div class="field">
@@ -441,9 +489,9 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h6" data-step="6" data-title="Home and family" data-optional hidden>
+    <div class="wstep" role="group" aria-labelledby="intake-h6" data-step="6" data-title="Home and family" hidden>
       <h2 id="intake-h6" tabindex="-1">Home and family.</h2>
-      <p class="help">All optional. Skip anything that does not apply.</p>
+      <p class="help">Everything on this page is required except the “If” questions.</p>
       <h3 class="sub">Marital status</h3>
 
 <div class="tiles" role="radiogroup" aria-label="Marital status">
@@ -482,17 +530,17 @@
   <p class="err" id="in-years-err" hidden></p>
 </div>
       </div>
-      <h3 class="sub">Is your spouse in favor of you coming to biblical counseling?</h3>
+      <h3 class="sub">Is your spouse in favor of you coming to biblical counseling? <span class="opt">(if married)</span></h3>
 
-<div class="tiles" role="radiogroup" aria-label="Is your spouse in favor of you coming to biblical counseling?">
+<div class="tiles" data-required-if="marital:Married,Remarried,Separated" role="radiogroup" aria-label="Is your spouse in favor of you coming to biblical counseling?">
   
 <label class="tile"><input type="radio" name="spouse_favor" value="Yes"><span>Yes</span></label>
   
 <label class="tile"><input type="radio" name="spouse_favor" value="No"><span>No</span></label>
 </div>
-      <h3 class="sub">Is your spouse willing to come to biblical counseling, if needed?</h3>
+      <h3 class="sub">Is your spouse willing to come to biblical counseling, if needed? <span class="opt">(if married)</span></h3>
 
-<div class="tiles" role="radiogroup" aria-label="Is your spouse willing to come to biblical counseling, if needed?">
+<div class="tiles" data-required-if="marital:Married,Remarried,Separated" role="radiogroup" aria-label="Is your spouse willing to come to biblical counseling, if needed?">
   
 <label class="tile"><input type="radio" name="spouse_willing" value="Yes"><span>Yes</span></label>
   
@@ -501,8 +549,8 @@
       <div style="margin-top:20px">
       
 <div class="field">
-  <label for="in-kids">Do you have any children? If so, their ages</label>
-  <textarea id="in-kids" name="children" rows="2"></textarea>
+  <label for="in-kids">Do you have any children? If so, their ages<span class="req" aria-hidden="true"> *</span></label>
+  <textarea id="in-kids" name="children" required rows="2"></textarea>
 </div>
       
 <div class="field">
@@ -517,9 +565,9 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h7" data-step="7" data-title="Health and history" data-optional hidden>
+    <div class="wstep" role="group" aria-labelledby="intake-h7" data-step="7" data-title="Health and history" hidden>
       <h2 id="intake-h7" tabindex="-1">Health and history.</h2>
-      <p class="help">All optional.</p>
+      <p class="help">Everything on this page is required except the “Please explain” lines.</p>
       <h3 class="sub">Physical condition now</h3>
 
 <div class="tiles" role="radiogroup" aria-label="Physical condition now">
@@ -590,8 +638,8 @@
 </div>
       
 <div class="field">
-  <label for="in-events">Recent significant events (job loss, birth, death, successes, etc.)</label>
-  <textarea id="in-events" name="recent_events" rows="3"></textarea>
+  <label for="in-events">Recent significant events (job loss, birth, death, successes, etc.)<span class="req" aria-hidden="true"> *</span></label>
+  <textarea id="in-events" name="recent_events" required rows="3"></textarea>
 </div>
       <p class="err step-err" hidden></p>
       <div class="wactions">
@@ -600,19 +648,19 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h8" data-step="8" data-title="Faith" data-optional hidden>
+    <div class="wstep" role="group" aria-labelledby="intake-h8" data-step="8" data-title="Faith" hidden>
       <h2 id="intake-h8" tabindex="-1">Faith.</h2>
-      <p class="help">Faith is part of biblical counseling. Some people have questions, doubts, or painful experiences with it, and for others it is not an issue. Answer what you are comfortable with.</p>
+      <p class="help">Faith is part of biblical counseling. Some people have questions, doubts, or painful experiences with it, and for others it is not an issue. Please answer each question.</p>
       
 <div class="field">
-  <label for="in-aff">Religious or spiritual affiliation, if any</label>
-  <input id="in-aff" name="affiliation" type="text" >
+  <label for="in-aff">Religious or spiritual affiliation, if any<span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-aff" name="affiliation" required type="text" >
   <p class="err" id="in-aff-err" hidden></p>
 </div>
       
 <div class="field">
-  <label for="in-jesus">Do you believe in God? Who is Jesus Christ to you?</label>
-  <textarea id="in-jesus" name="who_is_jesus" rows="3"></textarea>
+  <label for="in-jesus">Do you believe in God? Who is Jesus Christ to you?<span class="req" aria-hidden="true"> *</span></label>
+  <textarea id="in-jesus" name="who_is_jesus" required rows="3"></textarea>
 </div>
       <h3 class="sub">Do you know with certainty that you would enter heaven upon your death?</h3>
 
@@ -622,24 +670,10 @@
   
 <label class="tile"><input type="radio" name="heaven" value="No"><span>No</span></label>
 </div>
-      <h3 class="sub">Any past or present involvement with the occult (for example Ouija boards, witchcraft, New Age practices, séances, fortune telling, or other)?</h3>
-
-<div class="tiles" role="radiogroup" aria-label="Any past or present involvement with the occult (for example Ouija boards, witchcraft, New Age practices, séances, fortune telling, or other)?">
-  
-<label class="tile"><input type="radio" name="occult" value="Yes"><span>Yes</span></label>
-  
-<label class="tile"><input type="radio" name="occult" value="No"><span>No</span></label>
-</div>
       
 <div class="field">
-  <label for="in-occult">If so, please explain</label>
-  <input id="in-occult" name="occult_details" type="text" >
-  <p class="err" id="in-occult-err" hidden></p>
-</div>
-      
-<div class="field">
-  <label for="in-faithchg">Recent changes (negative or positive) related to your religious faith?</label>
-  <input id="in-faithchg" name="faith_changes" type="text" >
+  <label for="in-faithchg"><strong>Recent changes (negative or positive) related to your religious faith?</strong><span class="req" aria-hidden="true"> *</span></label>
+  <input id="in-faithchg" name="faith_changes" required type="text" >
   <p class="err" id="in-faithchg-err" hidden></p>
 </div>
       <h3 class="sub">Do you pray or meditate?</h3>
@@ -686,6 +720,21 @@
   
 <label class="tile"><input type="radio" name="spoke_pastor" value="No"><span>No</span></label>
 </div>
+      <h3 class="sub">Any past or present involvement with the occult (for example Ouija boards, witchcraft, New Age practices, séances, fortune telling, or other)?</h3>
+
+<div class="tiles" role="radiogroup" aria-label="Any past or present involvement with the occult (for example Ouija boards, witchcraft, New Age practices, séances, fortune telling, or other)?">
+  
+<label class="tile"><input type="radio" name="occult" value="Yes"><span>Yes</span></label>
+  
+<label class="tile"><input type="radio" name="occult" value="No"><span>No</span></label>
+</div>
+      
+<div class="field">
+  <label for="in-occult">If so, please explain</label>
+  <input id="in-occult" name="occult_details" type="text" >
+  <p class="err" id="in-occult-err" hidden></p>
+</div>
+      
       <p class="err step-err" hidden></p>
       <div class="wactions">
         <button class="btn btn-outline" type="button" data-back>Back</button>
@@ -693,28 +742,23 @@
       </div>
     </div>
 
-    <div class="wstep" role="group" aria-labelledby="intake-h9" data-step="9" data-title="In your own words" data-optional hidden>
+    <div class="wstep" role="group" aria-labelledby="intake-h9" data-step="9" data-title="In your own words" hidden>
       <h2 id="intake-h9" tabindex="-1">In your own words.</h2>
-      <p class="help">A few sentences is plenty. Share only what you are comfortable with.</p>
+      <p class="help">A few sentences is plenty.</p>
       
 <div class="field">
-  <label for="in-other">Any other concerns, if you did not see them in the list earlier? (write in)</label>
-  <textarea id="in-other" name="other_concerns" rows="2"></textarea>
+  <label for="in-story">What brings you to biblical counseling at The Forge? Describe the struggles you face related to the concerns you chose.<span class="req" aria-hidden="true"> *</span></label>
+  <textarea id="in-story" name="what_brought_you" required rows="6"></textarea>
 </div>
       
 <div class="field">
-  <label for="in-story">What brings you to biblical counseling at The Forge? Describe the struggles you face related to the concerns you chose.</label>
-  <textarea id="in-story" name="what_brought_you" rows="6"></textarea>
+  <label for="in-tried">What have you done on your own to resolve the problem(s), and what are you hoping we can do for you?<span class="req" aria-hidden="true"> *</span></label>
+  <textarea id="in-tried" name="tried_and_hopes" required rows="5"></textarea>
 </div>
       
 <div class="field">
-  <label for="in-tried">What have you done on your own to resolve the problem(s), and what are you hoping we can do for you?</label>
-  <textarea id="in-tried" name="tried_and_hopes" rows="5"></textarea>
-</div>
-      
-<div class="field">
-  <label for="in-times">Your three best times for counseling during the week</label>
-  <textarea id="in-times" name="best_times" rows="2"></textarea>
+  <label for="in-times">Your three best times for biblical counseling during the week<span class="req" aria-hidden="true"> *</span></label>
+  <textarea id="in-times" name="best_times" required rows="2"></textarea>
 </div>
       <p class="err step-err" hidden></p>
       <div class="wactions">
@@ -768,30 +812,46 @@
   <div class="container footer-main">
     <div class="footer-brand">
       <img src="img/logo/footer-wordmark.png" alt="The Forge" width="210" height="48">
-      <p>A Christian nonprofit strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
+      <p>Strengthening men through biblical counseling, trusted friendships, and training in faithful leadership.</p>
       
 <ul class="social" aria-label="Follow The Forge">
-  <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
-  <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.6 1.8-1.6h1.5V3.5c-.3 0-1.2-.2-2.3-.2-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z" fill="currentColor"/></svg></a></li>
-  <li><a href="https://linktr.ee/theforge.kc" aria-label="The Forge on YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.instagram.com/theforge.kc/" target="_blank" rel="noopener" aria-label="The Forge on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="16.2" y="6.2" width="1.8" height="1.8" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.facebook.com/theforgekc" target="_blank" rel="noopener" aria-label="The Forge on Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.9c0-.9.4-1.6 1.8-1.6h1.5V3.5c-.3 0-1.2-.2-2.3-.2-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.youtube.com/@TheForgeKC" target="_blank" rel="noopener" aria-label="The Forge on YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg></a></li>
+  <li><a href="https://www.linkedin.com/company/the-forge-initiative-inc/" target="_blank" rel="noopener" aria-label="The Forge on LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"/><rect x="6.6" y="10" width="2.2" height="7" fill="currentColor"/><circle cx="7.7" cy="7.4" r="1.3" fill="currentColor"/><path d="M11 10h2.1v1c.5-.8 1.3-1.2 2.4-1.2 2 0 2.9 1.2 2.9 3.4V17h-2.2v-3.4c0-1-.4-1.6-1.3-1.6-1 0-1.7.7-1.7 1.8V17H11z" fill="currentColor"/></svg></a></li>
 </ul>
     </div>
-    <nav aria-label="Footer">
-      <h2>Explore</h2>
+    <nav aria-label="How we help">
+      <h2>How We Help</h2>
       <ul>
         <li><a href="counseling.html">Biblical Counseling</a></li>
         <li><a href="groups.html">Groups</a></li>
-        <li><a href="leaders.html">Leader Equipping</a></li>
+        <li><a href="leaders.html">Equipping</a></li>
         <li><a href="veterans.html">Veterans</a></li>
-        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="get-involved.html">Get Involved</a></li>
-        <li><a href="privacy.html">Privacy Policy</a></li>
       </ul>
     </nav>
-    <div>
+    <nav aria-label="About The Forge">
+      <h2>About The Forge</h2>
+      <ul>
+        <li><a href="about.html#story">Our story</a></li>
+        <li><a href="about.html#beliefs">What we believe</a></li>
+        <li><a href="about.html#leadership">Leadership</a></li>
+        <li><a href="get-involved.html#partner">Our partners</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="Ways to support">
+      <h2>Ways to support</h2>
+      <ul>
+        <li><a href="https://theforgeinitiative.churchcenter.com/giving" target="_blank" rel="noopener">Give</a></li>
+        <li><a href="get-involved.html#partner">Partner with us</a></li>
+        <li><a href="groups.html#events">Upcoming events</a></li>
+        <li><a href="https://theforgeinitiative.churchcenter.com/calendar" target="_blank" rel="noopener">Calendar</a></li>
+      </ul>
+    </nav>
+    <div class="footer-contact">
       <h2>Contact</h2>
       <ul>
+        <li class="footer-where">Kansas City · Tulsa · Online</li>
         <li><a href="tel:+19132146914">(913) 214-6914</a></li>
         <li><a href="mailto:info@theforge.org">info@theforge.org</a></li>
         <li>6480 Sprint Pkwy, Suite I<br>Overland Park, KS 66211</li>
@@ -800,11 +860,12 @@
     </div>
   </div>
   <div class="container footer-legal">
-    <p>© 2026 The Forge Initiative, Inc. A 501(c)(3) charitable organization. The Forge is not a licensed counseling agency.</p>
+    <p>© 2026 The Forge Initiative, Inc. A 501(c)(3) charitable organization. <a href="privacy.html">Privacy Policy</a></p>
+    <p>The Forge is not a licensed counseling agency.</p>
   </div>
 </footer>
-<script src="js/forms-config.js"></script>
-<script src="js/main.js?v=6"></script>
-<script src="js/forms.js?v=5"></script>
+<script src="js/forms-config.js?v=2"></script>
+<script src="js/main.js?v=22"></script>
+<script src="js/forms.js?v=7"></script>
 </body>
 </html>
